@@ -43,3 +43,15 @@ Rozmawiaj z Piotrem **po polsku**, krótko, jak na telefonie: wynik, nie proces.
 - „zrób post” → `post-social`: post na Instagram/Facebook z pytania z banku + link do poradnika.
 - „zmień na stronie …” / „dodaj zdjęcia” → `aktualizuj-strone`.
 - „jak wypadamy w AI?” → `raport-aeo`: czyta `aeo/rezultatai/SUVESTINE.md` i mówi, co poprawić.
+
+## ⚠️ GOOGLE CORE UPDATE'AI — PRIEŠ / PER / PO (2026-11-29, vienodas visuose repo)
+Google pirmą kartą **iš anksto** paskelbė *December 2026 Core Update* (2026-11-24; rollout **gruodį**, data dar
+nežinoma, ~12–14 d.; visos kalbos, taigi ir LT/LV/EE; fokusas – **ilgi, kelių dalių klausimai** ir asmeniniai
+rezultatai). Pilnas receptas: `kokybes-auditas/plans/METODAI.md` **§20**; šaltinis `kokybes-auditas/reports/seo/core_2026_12/`.
+- **Prieš:** bazė `frontier-agent/scripts/gsc_core_baze.py --zyme <pavadinimas>` (4 svetainės) + techninė švara
+  (be vidinių 404, 301 į tikslią vietą, validus sitemap, jokių išgalvotų skaičių schemoje).
+- **Per rollout** (nuo Google paskelbtos pradžios iki pabaigos): gyvose svetainėse **tik klaidų taisymai** —
+  jokių masinių title/meta, šablonų, struktūros keitimų; nieko negrąžinti „dėl kritimo".
+- **Po** (pabaiga + 14 d.): ta pati komanda su kita `--zyme`; eksperimentų, kurių matavimas kerta rollout,
+  rezultato savo pakeitimams nepriskirti. Turinys, kurį update'as apdovanoja: DUK pirkėjo žodžiais, „tinka / netinka",
+  palyginimai — atsakymai į ilgus klausimus. Naujus Google išankstinius pranešimus sekti `status.search.google.com`.
