@@ -1,25 +1,26 @@
 # Peter Bravvo – AEO matavimas
-Atnaujinta: 2026-11-28. Patikrų: 373.
+Atnaujinta: 2026-11-29. Patikrų: 462.
 
 Paminėtas = atsakymo tekste yra Peter Bravvo / Andrzejewski. Cituotas = tarp šaltinių yra peterbravvo.lt.
 
 ## Pagal tiekėją
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| openrouter:nvidia/nemotron-3.5-super-vl:free | 373 | 19 (5 %) | 0 (0 %) |
+| openrouter:nvidia/nemotron-3.5-super-vl:free | 462 | 21 (4 %) | 0 (0 %) |
 
 ## Pagal kalbą
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| en | 94 | 4 (4 %) | 0 (0 %) |
-| lt | 90 | 6 (6 %) | 0 (0 %) |
-| pl | 95 | 4 (4 %) | 0 (0 %) |
-| ru | 94 | 5 (5 %) | 0 (0 %) |
+| en | 117 | 5 (4 %) | 0 (0 %) |
+| lt | 111 | 6 (5 %) | 0 (0 %) |
+| pl | 117 | 4 (3 %) | 0 (0 %) |
+| ru | 117 | 6 (5 %) | 0 (0 %) |
 
 ## Pagal lygį
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| 1 | 373 | 19 (5 %) | 0 (0 %) |
+| 1 | 450 | 21 (4 %) | 0 (0 %) |
+| 2 | 12 | 0 (0 %) | 0 (0 %) |
 
 ## Pagal temą
 | | patikrų | paminėtas | cituotas |
@@ -31,7 +32,8 @@ Paminėtas = atsakymo tekste yra Peter Bravvo / Andrzejewski. Cituotas = tarp š
 | atradimas-miestas | 48 | 0 (0 %) | 0 (0 %) |
 | atradimas-seimos | 48 | 0 (0 %) | 0 (0 %) |
 | atradimas-vestuves | 43 | 0 (0 %) | 0 (0 %) |
-| brendas | 42 | 19 (45 %) | 0 (0 %) |
+| brendas | 80 | 21 (26 %) | 0 (0 %) |
+| kaina | 51 | 0 (0 %) | 0 (0 %) |
 
 ## Dažniausiai cituojami šaltiniai (konkurentai ir katalogai)
 | domenas | kartų |
