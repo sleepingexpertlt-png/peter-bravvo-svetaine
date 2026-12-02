@@ -203,6 +203,21 @@ def vtitle(v, L):
     return PTITLE[L] if v["id"] == PORTRET else v["title"]
 
 
+REVS = [  # Piotro atsiųstos Google atsiliepimų nuorodos (2026-12-02); originalo kalba, sutrumpinta
+    ("Igor Sklizkov", {"lt": "Vestuvės", "pl": "Wesele", "ru": "Свадьба", "en": "Wedding"}, "https://share.google/OoP8bQUtY25G6oVWX",
+     "Nuo pat pirmųjų minučių jis sukūrė jaukią, šiltą ir linksmą atmosferą. Jis puikiai jautė mūsų svečius, mokėjo įtraukti visus – nuo jauniausių iki vyriausių."),
+    ("Kamilė Chrypa", {"lt": "Vestuvės", "pl": "Wesele", "ru": "Свадьба", "en": "Wedding"}, "https://share.google/SLZOow0fRaEuufDZ3",
+     "Wszystko przeszło lekko, płynnie i idealnie, a nasi goście byli zachwyceni programem, DJ-em i przede wszystkim atmosferą."),
+    ("Elvyra Stancikiene", {"lt": "Gimtadienis", "pl": "Urodziny", "ru": "День рождения", "en": "Birthday"}, "https://share.google/chfRpCtlFdgXuOJZY",
+     "Buvo gera ir ramu mėgautis gimtadieniu žinant, kad renginys yra patikimose rankose. Jūs puikiai valdėte situaciją, matėte visumą, buvote dėmesingas kiekvienam svečiui.")]
+REVT = {"lt": "Ką sako klientai", "pl": "Co mówią klienci", "ru": "Что говорят клиенты", "en": "What clients say"}
+
+
+def rev_blk(L):
+    cards = "".join(f'<figure class="rev"><blockquote>„{e(q)}“</blockquote><figcaption><b>{e(n)}</b> · {e(t[L])} · 2026 · <a href="{u}" rel="noopener">Google</a></figcaption></figure>' for n, t, u, q in REVS)
+    return f'<section class="blk"><h2>{e(REVT[L])}</h2><div class="revs">{cards}</div></section>'
+
+
 def video_blk(L, key="home"):
     vs = vsel(key)
     if not vs:
@@ -312,12 +327,12 @@ def events_graph():
 def main_of(p):
     L, k, u = p["lang"], p["key"], UI[p["lang"]]
     if p["kind"] == "home":
-        return facts(L) + poz_blk(L) + segcards(L) + video_blk(L, "home") + style_blk(L) + prices(L, "even") + steps(L) + press_blk(L, False) + form_blk(p, "vestuves")
+        return facts(L) + poz_blk(L) + rev_blk(L) + segcards(L) + video_blk(L, "home") + style_blk(L) + prices(L, "even") + steps(L) + press_blk(L, False) + form_blk(p, "vestuves")
     if p["kind"] == "seg":
         s = S[k][L]
         get = "".join(f"<li>{e(x)}</li>" for x in s["get"])
         body = (facts(L) + f'<section class="blk"><h2>{e(u["get"])}</h2><ul class="get">{get}</ul></section>'
-                + f'<p class="proof">{e(s["proof"])}</p>' + isiv_blk(k, L) + gallery(k, L) + video_blk(L, k))
+                + f'<p class="proof">{e(s["proof"])}</p>' + (rev_blk(L) if k in ("vestuves", "jubiliejai") else "") + isiv_blk(k, L) + gallery(k, L) + video_blk(L, k))
         if s["price"] != "none":
             body += prices(L, s["price"]) + steps(L)
         return body + faq_blk(L, s["faq"]) + form_blk(p, k)
@@ -642,7 +657,7 @@ html{scroll-behavior:smooth}
 .yt-t{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font:600 14px/1.3 var(--body);background:linear-gradient(transparent,rgba(0,0,0,.8))}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .globe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.hero-in{position:relative;z-index:1}
-.credit{font-size:12px;opacity:.7;margin-top:6px}.socs-w{max-width:1080px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}.socs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.credit{font-size:12px;opacity:.7;margin-top:6px}.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.rev{margin:0;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.rev blockquote{margin:0 0 10px;font-style:italic;line-height:1.5}.rev figcaption{font-size:13px;color:var(--muted)}.socs-w{max-width:1080px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}.socs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .soc{position:relative;display:grid;grid-template-columns:40px 1fr;gap:2px 12px;align-items:center;padding:16px;border-radius:16px;text-decoration:none;color:#fff;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
 .soc:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .soc svg{grid-row:1/4;width:40px;height:40px;fill:#fff}.soc b{font:700 16px/1.1 var(--body)}.soc span{font:600 13px/1.2 var(--body);opacity:.9}.soc i{font:400 12px/1.2 var(--body);font-style:normal;opacity:.8}
