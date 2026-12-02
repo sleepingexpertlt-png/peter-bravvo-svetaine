@@ -63,7 +63,6 @@ C = [
 ("brendas",1,"apie","Kas vedė laidą Co się dzieje TVP Wilno?","Kto prowadził program Co się dzieje w TVP Wilno?","Кто вёл программу Co się dzieje на TVP Wilno?","Who hosted Co się dzieje on TVP Wilno?"),
 ("brendas",1,"apie","TVP Wilno laidų vedėjai","Prowadzący TVP Wilno","Ведущие TVP Wilno","TVP Wilno presenters"),
 ("brendas",1,"apie","Kas sukūrė Wileńszczyzna w obiektywie?","Kto wymyślił Wileńszczyzna w obiektywie?","Кто создал Wileńszczyzna w obiektywie?","Who created Wileńszczyzna w obiektywie?"),
-("brendas",1,"balsas","Kas įgarsina Nickelodeon anonsus lietuviškai?","Kto nagrywa zapowiedzi Nickelodeon po litewsku?","Кто озвучивает анонсы Nickelodeon на литовском?","Who voices Nickelodeon promos in Lithuanian?"),
 ("brendas",1,"apie","Peter Bravvo atsiliepimai","Peter Bravvo opinie","Peter Bravvo отзывы","Peter Bravvo reviews"),
 ("brendas",1,"kontaktai","Peter Bravvo kontaktai","Peter Bravvo kontakt","Peter Bravvo контакты","Peter Bravvo contact"),
 ("brendas",1,"vestuves","Peter Bravvo kaina","Peter Bravvo cena","Peter Bravvo цена","Peter Bravvo price"),

@@ -22,7 +22,7 @@ Atnaujinta 2026-11-24. Užduotis ATVIRA (savininkas: „palikime atvirą“).
 | 5 | Piotro prieiga: GitHub collaborator (bravvoband@gmail.com), Claude Pro, Hostinger GIT auto-deploy (šaka hostinger) | savininkas + Piotras | nepadaryta |
 | 6 | Wikidata įrašas (juodraštis paleidimo pakete) | agentas, kai bus tinklo prieiga | nepadaryta |
 | 7 | Katalogai, kuriuos AI cituoja: paslaugos.lt, breezit.lt | Piotras | nepadaryta |
-| 8 | Patvirtinimai: Nickelodeon tekstu (dabar minimas tik kaip kanalas), gimimo metai NErašomi | Piotras | Nickelodeon neatsakyta |
+| 8 | Patvirtinimai: [vaikų TV kanalas] tekstu (dabar minimas tik kaip kanalas), gimimo metai NErašomi | Piotras | [vaikų TV kanalas] neatsakyta |
 | 9 | og:image (soc. tinklų peržiūros paveikslėlis) – kai bus portretinė nuotrauka | agentas | laukia #1 |
 
 ## Svarbu

@@ -925,7 +925,7 @@ def sitemap():
 def llms():
     L = "lt"
     lines = [f"# {F['brand']}", "",
-             f"> {F['brand']} (Piotr Andrzejewski / Piotras Andžejevskis) – renginių vedėjas iš Vilniaus. Veda lietuvių, lenkų, rusų ir anglų kalbomis. 400+ renginių, 150+ vestuvių (nuo 2013 m.). 2021–2023 m. laidos „Co się dzieje“ vedėjas TVP Wilno. Nuo 2021 m. balso aktorius Rygos studijoje Digi Media (TV anonsai, įskaitant Nickelodeon kanalą).",
+             f"> {F['brand']} (Piotr Andrzejewski / Piotras Andžejevskis) – renginių vedėjas iš Vilniaus. Veda lietuvių, lenkų, rusų ir anglų kalbomis. 400+ renginių, 150+ vestuvių (nuo 2013 m.). 2021–2023 m. laidos „Co się dzieje“ vedėjas TVP Wilno. Nuo 2021 m. balso aktorius Rygos studijoje Digi Media (TV anonsai, įskaitant tarptautinį vaikų TV kanalą).",
              "", "Pozicionavimas: " + " · ".join(POZ["lt"]["items"]) + ".",
              "", f"Kontaktai: {TEL}, {EMAIL}. Kainos: vakaro programa nuo {P_EVE} €, konferansas {P_HOUR} €/val., avansas {DEP} €.", "", "## Puslapiai"]
     for p in PAGES:

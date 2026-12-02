@@ -53,7 +53,7 @@ HTTP/1.1 200 Connection Established
 HTTP/2 200 
 # Peter Bravvo
 
-> Peter Bravvo (Piotr Andrzejewski / Piotras Andžejevskis) – renginių vedėjas iš Vilniaus. Veda lietuvių, lenkų, rusų ir anglų kalbomis. 400+ renginių, 150+ vestuvių (nuo 2013 m.). 2021–2023 m. laidos „Co się dzieje“ vedėjas TVP Wilno. Nuo 2021 m. balso aktorius Rygos studijoje Digi Media (TV anonsai, įskaitant Nickelodeon kanalą).
+> Peter Bravvo (Piotr Andrzejewski / Piotras Andžejevskis) – renginių vedėjas iš Vilniaus. Veda lietuvių, lenkų, rusų ir anglų kalbomis. 400+ renginių, 150+ vestuvių (nuo 2013 m.). 2021–2023 m. laidos „Co się dzieje“ vedėjas TVP Wilno. Nuo 2021 m. balso aktorius Rygos studijoje Digi Media (TV anonsai, įskaitant [vaikų TV kanalas] kanalą).
 
 Pozicionavimas: Svajonių vestuvių vedėjas · Meilės ir laimės akimirkų vedėjas · Smagiausių gyvenimo akimirkų vedėjas · Vedėjas, kuris tampa draugu · Partneris renginių agentūroms · Vedėjas įmonių pristatymams, konferencijoms ir parodoms.
 

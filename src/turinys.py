@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Peter Bravvo – svetainės turinys 4 kalbomis.
 # Šaltinis: Piotro atsakymai (Google Sheet „grilinimo klausimai“, 2026-11-09).
-# Taisyklė: jokių faktų, kurių nėra atsakymuose. Nickelodeon – tik kaip kanalas (N2/N3), be logotipų.
+# Taisyklė: jokių faktų, kurių nėra atsakymuose. Vaikų TV kanalo pavadinimo NEMINĖTI (Piotro sutartis konfidenciali, 2026-12-02).
 
 LANGS = ["lt", "pl", "ru", "en"]
 SEGS = ["vestuves", "imones", "parodos", "jubiliejai", "seimos", "jaunimas", "miestas", "balsas"]
@@ -266,7 +266,7 @@ S["seimos"] = {
     get=["Programa, kurioje vienu metu smagu vaikams ir suaugusiems.",
          "Lietuvių, lenkų ir rusų kalbomis – kad suprastų visa giminė.",
          "Pats esu trijų vaikų tėtis, todėl žinau, kiek dėmesio reikia mažiesiems.",
-         "Mano balsą vaikai galėjo girdėti Nickelodeon kanalo anonsuose."],
+         "Mano balsą vaikai galėjo girdėti tarptautinio vaikų TV kanalo anonsuose."],
     proof="Vedžiau krikštynas, pirmąsias komunijas ir šeimos šventes; įgarsinau reklamas darželiui „Kaštonas“ ir Antakalnio pradinei mokyklai.",
     faq=[("Ar vedate renginius vien vaikams?", "Didžiausia mano patirtis – šeimos šventės, kur kartu švenčia vaikai ir suaugusieji. Dėl renginio vien vaikams parašykite – aptarsime."),
          ("Kiek kainuoja?", "Vakaro programa – nuo 1000 €, trumpesnei šventei – 200 €/val."),
@@ -277,7 +277,7 @@ S["seimos"] = {
     get=["Program, przy którym jednocześnie bawią się dzieci i dorośli.",
          "Po polsku, litewsku i rosyjsku – żeby zrozumiała cała rodzina.",
          "Sam jestem tatą trójki dzieci, więc wiem, ile uwagi potrzebują maluchy.",
-         "Mój głos dzieci mogły słyszeć w zapowiedziach kanału Nickelodeon."],
+         "Mój głos dzieci mogły słyszeć w zapowiedziach międzynarodowego kanału telewizyjnego dla dzieci."],
     proof="Prowadziłem chrzciny, Pierwsze Komunie i uroczystości rodzinne; nagrałem reklamy dla przedszkola „Kaštonas” i szkoły podstawowej na Antokolu.",
     faq=[("Czy prowadzisz imprezy tylko dla dzieci?", "Moje największe doświadczenie to uroczystości rodzinne, gdzie dzieci świętują razem z dorosłymi. W sprawie imprezy tylko dla dzieci – napiszcie, omówimy."),
          ("Ile to kosztuje?", "Program wieczoru – od 1000 €, krótsza uroczystość – 200 €/godz."),
@@ -288,7 +288,7 @@ S["seimos"] = {
     get=["Программа, на которой одновременно весело детям и взрослым.",
          "На русском, литовском и польском – чтобы поняла вся родня.",
          "Я сам папа троих детей и знаю, сколько внимания нужно малышам.",
-         "Мой голос дети могли слышать в анонсах канала Nickelodeon."],
+         "Мой голос дети могли слышать в анонсах международного детского телеканала."],
     proof="Вёл крестины, первые причастия и семейные праздники; озвучивал рекламу детского сада «Каштонас» и начальной школы в Антакальнисе.",
     faq=[("Ведёте мероприятия только для детей?", "Мой главный опыт – семейные праздники, где дети празднуют вместе со взрослыми. О празднике только для детей напишите – обсудим."),
          ("Сколько стоит?", "Программа вечера – от 1000 €, короткий праздник – 200 €/час."),
@@ -299,7 +299,7 @@ S["seimos"] = {
     get=["A programme that children and adults enjoy at the same time.",
          "In Lithuanian, Polish and Russian, so the whole family understands.",
          "I'm a father of three, so I know how much attention little ones need.",
-         "Children may have heard my voice in Nickelodeon channel promos."],
+         "Children may have heard my voice in promos for an international children's TV channel."],
     proof="I have hosted christenings, First Communions and family parties, and voiced ads for the Kaštonas kindergarten and Antakalnis primary school.",
     faq=[("Do you host children-only parties?", "My main experience is family celebrations where children and adults celebrate together. For a children-only party, write to me and we'll talk."),
          ("How much does it cost?", "The evening programme starts from 1000 €; a shorter party is 200 €/hour."),
@@ -402,9 +402,9 @@ S["miestas"] = {
 
 S["balsas"] = {
  "lt": dict(chip="Balsas reklamai", h1="Diktorius ir balso aktorius", title="Diktorius ir balso aktorius LT, PL, RU – Peter Bravvo",
-    desc="Diktorius Peter Bravvo: TV anonsai su Rygos studija Digi Media, tarp jų Nickelodeon kanalui, reklamos lietuvių, lenkų ir rusų kalbomis.",
-    lead="Nuo 2021 m. įgarsinu TV kanalų anonsus su Rygos studija Digi Media – tarp jų Nickelodeon kanalo filmukų anonsus ir pristatymus. Lietuvių, lenkų ir rusų kalbomis.",
-    get=["TV anonsai ir voice-over tekstai.",
+    desc="Diktorius Peter Bravvo: TV anonsai su Rygos studija Digi Media, tarp jų tarptautiniam vaikų TV kanalui, reklamos lietuvių, lenkų ir rusų kalbomis.",
+    lead="Nuo 2021 m. įgarsinu TV kanalų anonsus su Rygos studija Digi Media – tarp jų tarptautinio vaikų TV kanalo anonsus ir pristatymus. Lietuvių, lenkų ir rusų kalbomis.",
+    get=["TV anonsai ir voice-over tekstai.", "Įrašau savo studijoje – atsiųskite tekstą, gausite paruoštą failą.",
          "Reklamos radijui ir prekybos centrams, įskaitant reklamą radijui Znad Wilii.",
          "Reklama darželiui ir mokyklai – atiduota per porą dienų, be pataisų.",
          "Tembras šiltas ir gilus: nuo oficialaus tono iki šventiško ir energingo."],
@@ -413,9 +413,9 @@ S["balsas"] = {
          ("Kaip greitai?", "Trumpą reklamą dažniausiai atiduodu per porą dienų."),
          ("Kiek kainuoja?", "Priklauso nuo teksto ilgio ir naudojimo. Atsiųskite tekstą – atsakysiu su kaina.")], price="none"),
  "pl": dict(chip="Głos do reklam", h1="Lektor i aktor głosowy", title="Lektor PL, LT, RU – Peter Bravvo",
-    desc="Lektor Peter Bravvo: zapowiedzi TV z ryskim studiem Digi Media, w tym dla kanału Nickelodeon, reklamy po polsku, litewsku i rosyjsku.",
-    lead="Od 2021 roku nagrywam zapowiedzi kanałów TV z ryskim studiem Digi Media – w tym zapowiedzi i prezentacje bajek na kanale Nickelodeon. Po polsku, litewsku i rosyjsku.",
-    get=["Zapowiedzi TV i teksty voice-over.",
+    desc="Lektor Peter Bravvo: zapowiedzi TV z ryskim studiem Digi Media, w tym dla międzynarodowego kanału telewizyjnego dla dzieci, reklamy po polsku, litewsku i rosyjsku.",
+    lead="Od 2021 roku nagrywam zapowiedzi kanałów TV z ryskim studiem Digi Media – w tym zapowiedzi i prezentacje dla międzynarodowego kanału telewizyjnego dla dzieci. Po polsku, litewsku i rosyjsku.",
+    get=["Zapowiedzi TV i teksty voice-over.", "Nagrywam we własnym studiu – wyślij tekst, otrzymasz gotowy plik.",
          "Reklamy radiowe i do centrów handlowych, w tym reklama w Radiu Znad Wilii.",
          "Reklama dla przedszkola i szkoły – oddana w parę dni, bez poprawek.",
          "Ciepła, głęboka barwa: od tonu oficjalnego po świąteczny i energiczny."],
@@ -424,9 +424,9 @@ S["balsas"] = {
          ("Jak szybko?", "Krótką reklamę oddaję zwykle w parę dni."),
          ("Ile to kosztuje?", "Zależy od długości tekstu i pól eksploatacji. Przyślijcie tekst – odpowiem z ceną.")], price="none"),
  "ru": dict(chip="Голос для рекламы", h1="Диктор и актёр озвучки", title="Диктор LT, PL, RU – Peter Bravvo",
-    desc="Диктор Peter Bravvo: ТВ-анонсы с рижской студией Digi Media, в том числе для канала Nickelodeon, реклама на литовском, польском и русском.",
-    lead="С 2021 года озвучиваю анонсы ТВ-каналов с рижской студией Digi Media – в том числе анонсы и представления мультфильмов на канале Nickelodeon. На литовском, польском и русском.",
-    get=["ТВ-анонсы и тексты voice-over.",
+    desc="Диктор Peter Bravvo: ТВ-анонсы с рижской студией Digi Media, в том числе для международного детского телеканала, реклама на литовском, польском и русском.",
+    lead="С 2021 года озвучиваю анонсы ТВ-каналов с рижской студией Digi Media – в том числе анонсы и представления для международного детского телеканала. На литовском, польском и русском.",
+    get=["ТВ-анонсы и тексты voice-over.", "Записываю в собственной студии – пришлите текст, получите готовый файл.",
          "Реклама для радио и торговых центров, включая рекламу на радио Znad Wilii.",
          "Реклама для детского сада и школы – сдана за пару дней, без правок.",
          "Тёплый, глубокий тембр: от официального тона до праздничного и энергичного."],
@@ -435,9 +435,9 @@ S["balsas"] = {
          ("Как быстро?", "Короткую рекламу обычно сдаю за пару дней."),
          ("Сколько стоит?", "Зависит от длины текста и использования. Пришлите текст – отвечу с ценой.")], price="none"),
  "en": dict(chip="Voice-over", h1="Voice-over artist", title="Voice-over artist in Lithuanian, Polish, Russian – Peter Bravvo",
-    desc="Voice-over by Peter Bravvo: TV promos with Riga studio Digi Media, including for the Nickelodeon channel, and ads in Lithuanian, Polish and Russian.",
-    lead="Since 2021 I have voiced TV channel promos with the Riga studio Digi Media, including cartoon promos and presentations for the Nickelodeon channel. In Lithuanian, Polish and Russian.",
-    get=["TV promos and voice-over scripts.",
+    desc="Voice-over by Peter Bravvo: TV promos with Riga studio Digi Media, including for an international children's TV channel, and ads in Lithuanian, Polish and Russian.",
+    lead="Since 2021 I have voiced TV channel promos with the Riga studio Digi Media, including promos and presentations for an international children's TV channel. In Lithuanian, Polish and Russian.",
+    get=["TV promos and voice-over scripts.", "I record in my own studio – send the text and get a ready-to-air file.",
          "Radio and shopping-centre ads, including an ad on Radio Znad Wilii.",
          "An ad for a kindergarten and a school, delivered in a couple of days with no revisions.",
          "A warm, deep timbre, from formal to festive and energetic."],

@@ -26,7 +26,7 @@ Rozmawiaj z Piotrem **po polsku**, krótko, jak na telefonie: wynik, nie proces.
 - Wodzirej od 2013 (pierwsza impreza: studniówka). 400+ imprez, 150+ wesel. BRAVVO BAND z Janem 2012–2013, solo od ok. 2020.
 - Języki: LT, PL, RU swobodnie; EN – części oficjalne.
 - Za granicą: Łotwa, Polska, Dania, Holandia. Najczęściej: Royal Silva, Vilnius Palace, Villa Bonita, Karklėnų Resort.
-- TVP Wilno „Co się dzieje” 2021–2023. Lektor w Digi Media (Ryga) od 2021: zapowiedzi TV, w tym kanał Nickelodeon (bez logo, postaci, tytułów).
+- TVP Wilno „Co się dzieje” 2021–2023. Lektor w Digi Media (Ryga) od 2021: zapowiedzi TV, w tym dla międzynarodowego kanału dla dzieci. NAZWY KANAŁU (Nickelodeon) NIE PODAWAĆ – umowa poufna, wymaga pisemnej zgody studia (Piotr, 2026-12-02).
 - Koncerty: Noc Świętojańska w Rudominie 2024 z DJ Jovani, zapalenie choinki w Niemenczynie i Rudominie, Miss Polka Litwy, dożynki w Kabiszkach, Compensa.
 - Ceny: program wieczoru od 1000 €, konferansjerka 200 €/h, zaliczka 300 €. DJ i sprzęt – koledzy, osobny rachunek.
 - Kontakt: +370 607 03318, bravvoband@gmail.com, WhatsApp wa.me/37060703318.
