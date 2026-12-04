@@ -4,3 +4,18 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+# Saugumo antraštės. Nieko neblokuoja ir nekeičia atsakymo kodo – tik pasako naršyklei,
+# kaip elgtis su puslapiu. Joks tikras lankytojas dėl jų negauna 403 ar 404.
+<IfModule mod_headers.c>
+  # naršyklė neatspėlioja failo tipo (apsauga nuo pakišto turinio)
+  Header always set X-Content-Type-Options "nosniff"
+  # svetainės nepavyks įdėti į svetimą rėmelį (clickjacking)
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # į svetimas svetaines siunčiamas tik domenas, ne visas adresas
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # puslapis neprašo kameros, mikrofono, vietos ir mokėjimų – jų ir nenaudoja
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+  # 180 d. laikyti svetainę tik per https (atšaukiama išėmus šią eilutę ir palaukus, kol pasibaigs)
+  Header always set Strict-Transport-Security "max-age=15552000" env=HTTPS
+</IfModule>
