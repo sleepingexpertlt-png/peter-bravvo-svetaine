@@ -55,3 +55,10 @@ rezultatai). Pilnas receptas: `kokybes-auditas/plans/METODAI.md` **§20**; šalt
 - **Po** (pabaiga + 14 d.): ta pati komanda su kita `--zyme`; eksperimentų, kurių matavimas kerta rollout,
   rezultato savo pakeitimams nepriskirti. Turinys, kurį update'as apdovanoja: DUK pirkėjo žodžiais, „tinka / netinka",
   palyginimai — atsakymai į ilgus klausimus. Naujus Google išankstinius pranešimus sekti `status.search.google.com`.
+
+## 🔎 SEO DUOMENYS — iš kur imti (2026-12-03, vienodas visuose repo)
+Prieš bet kokią SEO duomenų užklausą (paieškų kiekiai, pozicijos, konkurentai, atgalinės nuorodos, auditas, Trends)
+ir prieš sakant „neturim duomenų" — skill **`seo-duomenys`** (`.claude/skills/seo-duomenys/SKILL.md`): 8 šaltinių
+eilė nuo nemokamų (Search Console, Keyword Planner, Trends — per VPS) iki mokamų (DataForSEO, Ahrefs).
+**OpenSEO įdiegta VPS 2026-12-02** (`/opt/open-seo`, `127.0.0.1:3012`) — ekranas ant to paties DataForSEO, ne
+pakaitalas; dabartinė būsena `kokybes-auditas/plans/KUR_GYVENA.md` §4c. Mokami šaltiniai — tik su GO ir ribos skaičiumi.
