@@ -1,36 +1,36 @@
 # Peter Bravvo – AEO matavimas
-Atnaujinta: 2026-12-10. Patikrų: 1360.
+Atnaujinta: 2026-12-11. Patikrų: 1450.
 
 Paminėtas = atsakymo tekste yra Peter Bravvo / Andrzejewski. Cituotas = tarp šaltinių yra peterbravvo.lt.
 
 ## Pagal tiekėją
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| openrouter:nvidia/nemotron-3.5-super-vl:free | 1360 | 21 (1 %) | 0 (0 %) |
+| openrouter:nvidia/nemotron-3.5-super-vl:free | 1450 | 21 (1 %) | 0 (0 %) |
 
 ## Pagal kalbą
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| en | 341 | 5 (1 %) | 0 (0 %) |
-| lt | 339 | 6 (1 %) | 0 (0 %) |
-| pl | 340 | 4 (1 %) | 0 (0 %) |
-| ru | 340 | 6 (1 %) | 0 (0 %) |
+| en | 363 | 5 (1 %) | 0 (0 %) |
+| lt | 359 | 6 (1 %) | 0 (0 %) |
+| pl | 364 | 4 (1 %) | 0 (0 %) |
+| ru | 364 | 6 (1 %) | 0 (0 %) |
 
 ## Pagal lygį
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| 1 | 733 | 21 (2 %) | 0 (0 %) |
+| 1 | 823 | 21 (2 %) | 0 (0 %) |
 | 2 | 308 | 0 (0 %) | 0 (0 %) |
 | 3 | 319 | 0 (0 %) | 0 (0 %) |
 
 ## Pagal temą
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| atradimas-balsas | 48 | 0 (0 %) | 0 (0 %) |
+| atradimas-balsas | 94 | 0 (0 %) | 0 (0 %) |
 | atradimas-imones | 96 | 0 (0 %) | 0 (0 %) |
 | atradimas-jaunimas | 96 | 0 (0 %) | 0 (0 %) |
 | atradimas-jubiliejai | 96 | 0 (0 %) | 0 (0 %) |
-| atradimas-miestas | 52 | 0 (0 %) | 0 (0 %) |
+| atradimas-miestas | 96 | 0 (0 %) | 0 (0 %) |
 | atradimas-seimos | 96 | 0 (0 %) | 0 (0 %) |
 | atradimas-vestuves | 91 | 0 (0 %) | 0 (0 %) |
 | balsas | 40 | 0 (0 %) | 0 (0 %) |
