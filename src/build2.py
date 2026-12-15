@@ -5,7 +5,7 @@ Nuotraukos: įdėkite JPG/WEBP į foto/<segmentas>/ (vestuves, imones, ...) ir p
 """
 import datetime, glob, html, json, os, re, shutil, urllib.parse
 BUILD_DATE = "2026-11-25"  # pastovi data, kad FTP keltų tik tikrai pakeistus failus
-from turinys import LANGS, SEGS, SLUG, UI, S, HOME, ABOUT, CONTACT, TEMA, POZ, SUKIS, ISIV
+from turinys import LANGS, SEGS, SLUG, UI, S, HOME, ABOUT, CONTACT, TEMA, POZ, SUKIS, ISIV, PRIV, SUTIK
 TH = lambda sg: TEMA.get(sg, sg)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -15,6 +15,7 @@ e = html.escape
 TEL, TEL_RAW, EMAIL = F["tel"], F["tel_raw"], F["email"]
 WA = "https://wa.me/" + TEL_RAW.lstrip("+")
 GBP = F["gbp"]
+GA4 = (F.get("ga4_id") or "").strip()  # pvz. G-XXXXXXXXXX; tuščias -> analitika ir juosta NEgeneruojamos
 P_EVE, P_HOUR, DEP = F["price_evening"], F["price_hour"], F["deposit_eur"]
 PID, SID, WID = DOMAIN + "/#person", DOMAIN + "/#service", DOMAIN + "/#website"
 SAME = ["https://www.instagram.com/peter_bravvo/", "https://www.instagram.com/bravvoband/", "https://www.facebook.com/PeterBravvo",
@@ -31,10 +32,12 @@ for L in LANGS:
         PAGES.append(dict(id=f"{L}-{sg}", lang=L, key=sg, kind="seg", seg=TH(sg)))
     PAGES.append(dict(id=f"{L}-apie", lang=L, key="apie", kind="about", seg="visi"))
     PAGES.append(dict(id=f"{L}-kontaktai", lang=L, key="kontaktai", kind="contact", seg="visi"))
+    if GA4:  # privatumo puslapis reikalingas tik kartu su analitika ir slapukų juosta
+        PAGES.append(dict(id=f"{L}-privatumas", lang=L, key="privatumas", kind="priv", seg="visi"))
 for p in PAGES:
     p["path"] = SLUG[p["lang"]][p["key"]]
     L, k = p["lang"], p["key"]
-    src = HOME[L] if k == "home" else ABOUT[L] if k == "apie" else CONTACT[L] if k == "kontaktai" else S[k][L]
+    src = HOME[L] if k == "home" else ABOUT[L] if k == "apie" else CONTACT[L] if k == "kontaktai" else PRIV[L] if k == "privatumas" else S[k][L]
     p["title"], p["desc"] = src["title"], src["desc"]
     p["h1"] = src["h1"]
 # ---------- žinynas ----------
@@ -336,6 +339,10 @@ def main_of(p):
         if s["price"] != "none":
             body += prices(L, s["price"]) + steps(L)
         return body + faq_blk(L, s["faq"]) + form_blk(p, k)
+    if p["kind"] == "priv":
+        secs = "".join('<section class="blk prose measure"><h2>' + e(h) + '</h2>' + "".join(f"<p>{e(x)}</p>" for x in ps) + "</section>"
+                       for h, ps in PRIV[L]["secs"])
+        return secs
     if p["kind"] == "about":
         paras = "".join(f'<p>{e(x)}</p>' for x in ABOUT[L]["paras"])
         return facts(L) + f'<section class="blk measure prose">{paras}</section>' + gallery("apie", L) + video_blk(L, "apie") + style_blk(L) + press_blk(L, True) + form_blk(p, "vestuves")
@@ -374,6 +381,7 @@ def lead_of(p):
     if k == "home": return HOME[L]["lead"]
     if k == "apie": return ABOUT[L]["paras"][0]
     if k == "kontaktai": return CONTACT[L]["need"]
+    if k == "privatumas": return PRIV[L]["lead"]
     if p["kind"] == "hub": return ZUI[L]["hub_lead"]
     if p["kind"] == "art": return p["art"]["answer"]
     return S[k][L]["lead"]
@@ -385,6 +393,14 @@ def langs_nav(p):
         cur = ' aria-current="true"' if L == p["lang"] else ""
         out.append(f'<a href="{LINK(f"{L}-{p["key"]}")}" hreflang="{L}" lang="{L}"{cur}>{LANG_NAME[L]}</a>')
     return '<nav class="langs" aria-label="Kalba / Język / Язык / Language">' + "".join(out) + "</nav>"
+
+
+def legal_blk(L):
+    """Privatumo nuoroda + „Slapukų nustatymai“. Rodoma tik kai įjungta analitika (yra ga4_id)."""
+    if not GA4:
+        return ""
+    return (f'<p class="legal"><a href="{LINK(f"{L}-privatumas")}">{e(PRIV[L]["h1"])}</a>'
+            f' · <a class="pb-ck-open" href="{LINK(f"{L}-privatumas")}">{e(SUTIK[L]["reopen"])}</a></p>')
 
 
 def section_html(p):
@@ -400,7 +416,7 @@ def section_html(p):
 {chooser(p)}
 <main class="wrap">{main_of(p)}</main>
 {social_blk(L)}
-<footer class="foot wrap"><p><b>{e(F["brand"])}</b> · {e(u["foot"])}</p><p><a href="tel:{TEL_RAW}">{e(TEL)}</a> · <a href="mailto:{EMAIL}">{e(EMAIL)}</a> · <a href="{F["profiles"]["instagram"]}" rel="noopener">Instagram</a> · <a href="{F["profiles"]["facebook"]}" rel="noopener">Facebook</a> · <a href="{F["profiles"]["youtube"]}" rel="noopener">YouTube</a> · <a href="{GBP}" rel="noopener">Google</a></p><p class="credit" lang="en">Powered by <a href="https://marsalas.lt" rel="noopener">MB Maršalas</a></p></footer>
+<footer class="foot wrap"><p><b>{e(F["brand"])}</b> · {e(u["foot"])}</p><p><a href="tel:{TEL_RAW}">{e(TEL)}</a> · <a href="mailto:{EMAIL}">{e(EMAIL)}</a> · <a href="{F["profiles"]["instagram"]}" rel="noopener">Instagram</a> · <a href="{F["profiles"]["facebook"]}" rel="noopener">Facebook</a> · <a href="{F["profiles"]["youtube"]}" rel="noopener">YouTube</a> · <a href="{GBP}" rel="noopener">Google</a></p>{legal_blk(L)}<p class="credit" lang="en">Powered by <a href="https://marsalas.lt" rel="noopener">MB Maršalas</a></p></footer>
 </section>'''
 
 
@@ -860,6 +876,83 @@ if os.path.exists(_vf):
             k, v = ln.strip().split("=", 1); VERIF[k.strip()] = v.strip()
 
 
+# ---------- slapukų sutikimas ir analitika (Google Consent Mode v2) ----------
+# Taisyklė: be sutikimo Google Analytics NEįkeliamas ir slapukų nėra. Niekas neblokuojamas, niekam negrąžinamas 403/404.
+# Jei faktai.json neturi "ga4_id", visa tai negeneruojama – svetainė lieka tokia, kokia buvo.
+CONSENT_CSS = r"""
+.legal{font-size:12px;margin-top:6px}.legal a{color:var(--muted)}
+.pb-ck{position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--card);color:var(--ink);
+ border-top:1px solid var(--line);box-shadow:0 -8px 30px rgba(0,0,0,.25);padding:14px 16px;display:none}
+.pb-ck[data-open="1"]{display:block}
+.pb-ck-in{max-width:860px;margin:0 auto;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.pb-ck h2{font:600 1rem/1.3 var(--body);margin:0 0 4px}
+.pb-ck p{margin:0;font:400 .88rem/1.5 var(--body);color:var(--muted);max-width:60ch}
+.pb-ck a{color:var(--accent)}
+.pb-ck-t{flex:1 1 320px;min-width:260px}
+.pb-ck-b{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pb-ck-b button{font:600 .9rem/1 var(--body);padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+ background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
+.pb-ck-b button.y{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.pb-ck-b button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:560px){.pb-ck-b{width:100%}.pb-ck-b button{flex:1 1 auto}}
+"""
+
+CONSENT_JS = r"""
+(function(){
+ var ID='__GA4ID__', N='pb_consent', YES='v1-yes', NO='v1-no';
+ window.dataLayer=window.dataLayer||[];
+ function gtag(){dataLayer.push(arguments)}
+ window.gtag=gtag;
+ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+ gtag('set','ads_data_redaction',true);
+ function rd(){var m=document.cookie.match(/(?:^|;\s*)pb_consent=([^;]*)/);return m?decodeURIComponent(m[1]):''}
+ function wr(v){var d=new Date();d.setTime(d.getTime()+365*864e5);
+  document.cookie=N+'='+v+';expires='+d.toUTCString()+';path=/;SameSite=Lax'+(location.protocol==='https:'?';Secure':'')}
+ var up=false;
+ function load(){if(up)return;up=true;
+  var sc=document.createElement('script');sc.async=true;sc.src='https://www.googletagmanager.com/gtag/js?id='+ID;
+  document.head.appendChild(sc);gtag('js',new Date());gtag('config',ID,{anonymize_ip:true})}
+ function yes(){wr(YES);gtag('consent','update',{analytics_storage:'granted'});load();hide()}
+ function no(){wr(NO);gtag('consent','update',{analytics_storage:'denied'});hide()}
+ function box(){return document.querySelector('.pb-ck')}
+ function show(){var b=box();if(b)b.setAttribute('data-open','1')}
+ function hide(){var b=box();if(b)b.setAttribute('data-open','0')}
+ function gpc(){return navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1'}
+ function init(){
+  var b=box();if(!b)return;
+  b.querySelector('.y').addEventListener('click',yes);
+  b.querySelector('.n').addEventListener('click',no);
+  Array.prototype.forEach.call(document.querySelectorAll('.pb-ck-open'),function(a){
+   a.addEventListener('click',function(ev){ev.preventDefault();show()})});
+  var v=rd();
+  if(v===YES){gtag('consent','update',{analytics_storage:'granted'});load();return}
+  if(v===NO)return;
+  if(gpc()){wr(NO);return}          /* paisome GPC / Do Not Track – juostos nerodome, slapukų nededame */
+  show();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+"""
+
+
+def consent_head():
+    if not GA4:
+        return ""
+    return "<script>" + CONSENT_JS.replace("__GA4ID__", GA4) + "</script>"
+
+
+def consent_banner(L):
+    if not GA4:
+        return ""
+    t = SUTIK[L]
+    return (f'<aside class="pb-ck" data-open="0" role="region" aria-label="{e(t["title"])}"><div class="pb-ck-in">'
+            f'<div class="pb-ck-t"><h2>{e(t["title"])}</h2><p>{e(t["body"])} '
+            f'<a href="{LINK(f"{L}-privatumas")}">{e(t["more"])}</a>.</p></div>'
+            f'<div class="pb-ck-b"><button type="button" class="y">{e(t["yes"])}</button>'
+            f'<button type="button" class="n">{e(t["no"])}</button></div>'
+            f'</div></aside>')
+
+
 def head_common():
     v = ""
     if VERIF.get("google"): v += f'<meta name="google-site-verification" content="{e(VERIF["google"])}">'
@@ -885,9 +978,9 @@ def render_static(p):
 <title>{e(p["title"])}</title><meta name="description" content="{e(p["desc"])}"><link rel="canonical" href="{url}">{alternates(p)}
 <meta property="og:type" content="{"article" if p["kind"] == "art" else "profile"}"><meta property="og:title" content="{e(p["title"])}"><meta property="og:description" content="{e(p["desc"])}"><meta property="og:url" content="{url}"><meta property="og:locale" content="{og_loc}"><meta property="og:image" content="{DOMAIN}/foto/og/{hero_key(p)}-{p["lang"]}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(graph_for(p), ensure_ascii=False)}</script>
-<style>{CSS}</style></head><body>
+<style>{CSS}{CONSENT_CSS if GA4 else ""}</style>{consent_head()}</head><body>
 <a class="skip" href="#f-{p["id"]}" style="position:absolute;left:-9999px">{e(UI[p["lang"]]["skip"])}</a>
-{body}
+{body}{consent_banner(p["lang"])}
 <script>{JS}window.PBscene(document.querySelector('.pg'));</script></body></html>'''
 
 
@@ -955,6 +1048,21 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\\.(.*)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+# Saugumo antraštės. Nieko neblokuoja ir nekeičia atsakymo kodo – tik pasako naršyklei,
+# kaip elgtis su puslapiu. Joks tikras lankytojas dėl jų negauna 403 ar 404.
+<IfModule mod_headers.c>
+  # naršyklė neatspėlioja failo tipo (apsauga nuo pakišto turinio)
+  Header always set X-Content-Type-Options "nosniff"
+  # svetainės nepavyks įdėti į svetimą rėmelį (clickjacking)
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # į svetimas svetaines siunčiamas tik domenas, ne visas adresas
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # puslapis neprašo kameros, mikrofono, vietos ir mokėjimų – jų ir nenaudoja
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+  # 180 d. laikyti svetainę tik per https (atšaukiama išėmus šią eilutę ir palaukus, kol pasibaigs)
+  Header always set Strict-Transport-Security "max-age=15552000" env=HTTPS
+</IfModule>
 """
 
 
