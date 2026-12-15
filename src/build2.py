@@ -430,7 +430,6 @@ def graph_for(p):
               "givenName": "Piotr", "familyName": "Andrzejewski", "url": DOMAIN + "/",
               "jobTitle": [JOB[L], "TV presenter", "Voice-over artist"], "knowsLanguage": F["languages"],
               "homeLocation": {"@type": "City", "name": "Vilnius"},
-              "alumniOf": {"@type": "CollegeOrUniversity", "name": "John Paul II Catholic University of Lublin"},
               "sameAs": SAME,
               "image": [{"@type": "ImageObject", "url": f"{DOMAIN}/foto/h/p{n:02d}.webp", "caption": ALT[L]} for n in sorted(set(FOTOJ["hero"].values()))],
               "subjectOf": [{"@id": DOMAIN + "/#video-portret"}] + [{"@type": "Article" if x["type"] in ("about", "mention") else "CreativeWork", "name": x["t"], "url": x["url"],
@@ -957,7 +956,8 @@ def head_common():
     v = ""
     if VERIF.get("google"): v += f'<meta name="google-site-verification" content="{e(VERIF["google"])}">'
     if VERIF.get("bing"): v += f'<meta name="msvalidate.01" content="{e(VERIF["bing"])}">'
-    return '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' + v + FONTS
+    ico = '<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">'
+    return '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' + v + ico + FONTS
 
 
 def alternates(p):
@@ -1109,6 +1109,8 @@ def build():
     if os.path.isdir(os.path.join(ROOT, "foto")):
         shutil.copytree(os.path.join(ROOT, "foto"), os.path.join(dist, "foto"))
     open(os.path.join(dist, "robots.txt"), "w").write(ROBOTS.replace("{D}", DOMAIN))
+    for fn in os.listdir(os.path.join(ROOT, "static")) if os.path.isdir(os.path.join(ROOT, "static")) else []:
+        shutil.copy(os.path.join(ROOT, "static", fn), os.path.join(dist, fn))
     open(os.path.join(dist, "sitemap.xml"), "w").write(sitemap())
     open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write(llms())
     open(os.path.join(dist, "llms-full.txt"), "w", encoding="utf-8").write(llms_full())
