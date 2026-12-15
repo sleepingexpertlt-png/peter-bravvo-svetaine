@@ -1,0 +1,942 @@
+{
+ "meta": {
+  "domain": "peterbravvo.lt",
+  "url": "https://peterbravvo.lt/",
+  "audit_date": "2026-12-15",
+  "pages_crawled": 121,
+  "html_pages": 120,
+  "sitemap_urls": 120,
+  "data_sources": [
+   "crawl_site.py",
+   "render_page.py (raw HTML)",
+   "agentic_check.py",
+   "content_quality.py",
+   "Node Playwright (lab)",
+   "WebSearch",
+   "AEO botas (OpenRouter :free)"
+  ],
+  "unavailable": [
+   "GSC (nepatvirtintas)",
+   "GA4 (ID tuščias)",
+   "CrUX",
+   "DataForSEO",
+   "Lighthouse agentic (nėra Chromium)",
+   "www.peterbravvo.lt (sandbox)"
+  ]
+ },
+ "summary": {
+  "health_score": 79.8,
+  "business_type": "Paslaugos teritorijoje (SAB): renginių vedėjas, Vilnius, LT/PL/RU/EN",
+  "top_findings": [
+   "Svetainės nėra paieškos indekse – 0/6 paieškų, net pagal vardą",
+   "Nėra profilio paslaugos.lt, kuris dominuoja LT/RU užklausose",
+   "DJ faktų prieštaravimas: „mano komanda“ vs „kolegos, atskira sąskaita“ (10 psl.)",
+   "29 title >60 simb., 9 description >155",
+   "20 VideoObject be uploadDate; Article be image ir datų"
+  ],
+  "quick_wins": [
+   "Search Console: Piotras spaudžia „Zweryfikuj“ + pateikia sitemap",
+   "Bing Webmaster + IndexNow",
+   "paslaugos.lt profilis (tekstai fixes/05)",
+   "favicon",
+   "DJ formuluotės suvienodinimas"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 88,
+   "weight": 22,
+   "what_works": [
+    "robots.txt (200): Allow / visiems, AI robotai (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended ir kt.) leidžiami, nurodytas Sitemap.",
+    "sitemap.xml galioja (kind=urlset, valid=true): 120 URL, visi 120 nuskaityti, 0 neaplankytų, 0 našlaičių (raw/sitemap-discovery.json, raw/crawl-summary.json).",
+    "Nuskaityta 121 puslapis, visi HTTP 200; 0 sugedusių vidinių nuorodų, 0 peradresavimo grandinių, 0 pasikartojančių title / description / H1.",
+    "Kanoninis URL kiekviename iš 120 HTML puslapių yra savęs nuoroda su pasvirąja brūkšne; hreflang (lt/pl/ru/en + x-default) 120/120 puslapių, abipusiškumas patikrintas visiems (site/ kopija): 0 neatitikimų, 0 nukreipimų į neegzistuojantį puslapį.",
+    "http:// -> https:// vienu 301 šuoliu (curl -sIL: 301, location https://peterbravvo.lt/); /vestuviu-vedejas -> /vestuviu-vedejas/ 301; vidinės nuorodos jau su pasvirąja brūkšne.",
+    "Nėra noindex jokiame iš 120 puslapių; 404 puslapis turi noindex ir grąžina tikrą 404.",
+    "Saugumo antraštės (2026-12-15 pakeitimas) gyvos: HSTS, X-Content-Type-Options nosniff, X-Frame-Options SAMEORIGIN, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy, CSP upgrade-insecure-requests - patikrinta /, /vestuviu-vedejas/, /pl/, /sitemap.xml, /llms.txt ir 404.",
+    "Statinė svetainė: turinys (title, H1, schema) yra pačiame HTML, atvaizdavimo skirtumo tarp raw ir render nėra (raw/render.err tuščias). Schema tipai pagrindiniame: Event, Person, ProfessionalService, ProfilePage, VideoObject, WebSite.",
+    "Yra llms.txt ir llms-full.txt.",
+    "sitemap.xml: 120 <url>, 0 dublių, visi su „/“ gale; 120/120 sutampa su sukurtais HTML (site/): trūkstamų URL 0, perteklinių URL 0. 404.html neįtrauktas (teisingai).",
+    "Crawl (121 URL) = 120 sitemap URL + /peter-bravvo.vcf (failas, ne puslapis); sitemap_urls_count=120, uncrawled_sitemap_urls=[] – pilnas sutapimas.",
+    "Hreflang sitemap'e: kiekvienas URL turi 4 xhtml:link (lt, pl, ru, en), įskaitant save; 480 nuorodų = 120×4; abipusiai ir sutampa su <link rel=alternate> HTML (0 skirtumų).",
+    "robots.txt nurodo Sitemap: https://peterbravvo.lt/sitemap.xml, leidžia Bingbot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot ir kt.; nėra Disallow."
+   ],
+   "findings": [
+    {
+     "title": "Nėra favicon: /favicon.ico grąžina 404, <head> neturi rel=icon",
+     "severity": "Medium",
+     "description": "curl -sI https://peterbravvo.lt/favicon.ico -> HTTP/2 404; grep '<link rel=\"...icon' site/index.html -> 0 rezultatų. Naršyklės kartoja užklausą kiekviename puslapyje, Google paieškos rezultatuose rodoma numatytoji piktograma.",
+     "recommendation": "Sugeneruoti favicon.ico + 48x48 / 180x180 PNG (apple-touch-icon) ir pridėti <link rel=icon> į build2.py šabloną.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -sI https://peterbravvo.lt/favicon.ico grąžina 200 image/*; <link rel=\"icon\"> yra index.html."
+    },
+    {
+     "title": "29 iš 121 puslapių title ilgesnis nei 60 simbolių (didžiausias 83)",
+     "severity": "Low",
+     "description": "Crawl: title_len>60 - 29 puslapiai. Pagrindinis: 'Renginių vedėjas Peter Bravvo – vestuvės, įmonių ir šeimos šventės (LT, PL, RU, EN)' = 83 simb. Kiti ilgi: /en/guide/how-much-does-a-wedding-host-cost, /pristatymu-konferenciju-vedejas ir kt. Ilgi title SERP'e nukertami; ranka nepatikrinta, ar tai kenkia paspaudimams (GSC duomenų nėra).",
+     "recommendation": "Trumpinti iki ~60 (pvz. 'Renginių vedėjas Peter Bravvo – vestuvės ir šventės'). SVARBU: gruodžio Core Update rollout metu masinių title keitimų neatlikti (CLAUDE.md) - atidėti iki pabaigos.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "crawl-summary.json: skaičius pages[].title_len>60 sumažėja iki 0."
+    },
+    {
+     "title": "7 puslapiai su meta description ilgesniu nei 160 simbolių (didžiausias 190)",
+     "severity": "Low",
+     "description": "Crawl: desc_len>160 - 7 puslapiai; trumpesnių nei 70 nėra.",
+     "recommendation": "Sutrumpinti iki 150-160 simbolių (taip pat laukti po Core Update rollout).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "pages[].desc_len>160 = 0."
+    },
+    {
+     "title": "Sitemap hreflang neturi x-default, nors puslapių HTML turi",
+     "severity": "Low",
+     "description": "sitemap.xml: grep -c x-default = 0; visų 120 puslapių <head> x-default yra (nukreipia į LT versiją). Signalai nesutampa tik formaliai; Google naudoja abu.",
+     "recommendation": "Į sitemap <xhtml:link> pridėti hreflang=\"x-default\" (build2.py).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c x-default site/sitemap.xml = 120."
+    },
+    {
+     "title": "Silpnos HSTS ir CSP antraštės",
+     "severity": "Low",
+     "description": "HSTS max-age=15552000 (180 d.), be includeSubDomains/preload. CSP tik 'upgrade-insecure-requests' (nėra script-src/default-src, object-src, base-uri) - transport_check.py: hsts-weak, csp-weak. Tai informacinė nuolaida: svetainė statinė, bet naudoja YouTube nuotraukas ir Google Fonts, griežtas CSP reikalautų testavimo.",
+     "recommendation": "Vėliau: HSTS 1 metai (31536000); CSP su default-src 'self' + leidžiami šaltiniai (fonts.googleapis.com, fonts.gstatic.com, i.ytimg.com, youtube-nocookie.com) - pirma Report-Only. Neblokuoti žmonių.",
+     "effort": "Medium",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI | grep -i strict-transport / content-security-policy."
+    },
+    {
+     "title": "Slapukų juosta ir GA4 gyvoje svetainėje nėra įjungta gyvoje svetainėje (neaktyvi)",
+     "severity": "Info",
+     "description": "Gyvas HTML: 0 atitikmenų 'consent|cookie|slapuk'; /privatumas/ -> 404; Playwright: 0 position:fixed elementų visuose 6 patikrintuose rodiniuose. Priežastis repo: commit dd7077c - juosta generuojama tik kai src/faktai.json 'ga4_id' netuščias; šiuo metu tuščias (build baitas į baitą sutampa su gyvąja, 120 psl.). Todėl šiandienos 'juosta pridėta' realiai neveikia; saugumo antraštės (.htaccess) veikia.",
+     "recommendation": "Tik informacija savininkui: juosta ir privatumo puslapis atsiras tik kai bus įrašytas GA4 matavimo ID. Prieš tai neskelbti kaip 'padaryta'. Įjungus - perpatikrinti CLS/LCP ir 124 puslapių sitemap.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "curl -s https://peterbravvo.lt/ | grep -ci consent > 0 po ga4_id įrašymo."
+    },
+    {
+     "title": "www.peterbravvo.lt nepatikrintas",
+     "severity": "Info",
+     "description": "www.peterbravvo.lt nepasiekiamas iš sandbox tinklo: curl grąžina 000, transport_check.py - 'DNS resolution failed' / proxy 403 (agent-proxy: host neleistinas). Negalima teigti nei kad www peradresuojamas į apex, nei kad neveikia. Nepatikrinta.",
+     "recommendation": "Patikrinti iš savininko kompiuterio: curl -sIL https://www.peterbravvo.lt/ ; jei DNS įrašo nėra - pridėti CNAME + 301 į apex.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sIL https://www.peterbravvo.lt/ -> 301 į https://peterbravvo.lt/."
+    },
+    {
+     "title": "5 HTML puslapiai su <300 žodžių",
+     "severity": "Low",
+     "description": "Crawl thin_pages_under_300w: /diktorius (291), /en/contact (256), /kontaktai (219), /pl/kontakt (227), /ru/kontakty (229), /zinynas/renginiu-vedejas-vilniaus-rajone (280). Kontaktų puslapiams tai normalu; vilniaus-rajono vadovui verta papildyti. Dar viena 'nuskaityta' nuoroda /peter-bravvo.vcf (ne HTML, H1=0) - tai ne klaida.",
+     "recommendation": "Papildyti /zinynas/renginiu-vedejas-vilniaus-rajone ir /diktorius ~100-200 žodžių DUK pirkėjo žodžiais (tik faktai iš faktai.json).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "word_count>=300."
+    },
+    {
+     "title": "Sitemap neturi <lastmod>",
+     "severity": "Medium",
+     "description": "120/120 URL be lastmod (tags: loc 120, link 480; lastmod 0). Google naudoja lastmod, jei jis patikimas; AI paieškos robotai (OAI-SearchBot, PerplexityBot) taip pat. Žinyno 72 straipsniai ir 11 kalbos pradžių – naujiena/atnaujinimas nematomi.",
+     "recommendation": "Rašyti tikrą lastmod iš git (paskutinio turinio pakeitimo data), ne build datą (kitaip 120 URL kiekvieną kartą keisis). build2.py: sitemap() funkcija (eil. 1024).",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c '<lastmod>' site/sitemap.xml = 120 ir datos skiriasi"
+    },
+    {
+     "title": "Sitemap hreflang neturi x-default, nors HTML turi",
+     "severity": "Low",
+     "description": "HTML <link rel=alternate hreflang=\"x-default\"> yra visuose 120 puslapių (src/build2.py:967, nukreipia į LT versiją), bet sitemap'e x-default nėra (120/120 be). Skirtumas nekenkia, bet signalai nesutampa.",
+     "recommendation": "Į sitemap pridėti <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=LT URL>.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "sitemap turi 5 xhtml:link kiekvienam URL"
+    },
+    {
+     "title": "/peter-bravvo.vcf nuoroda 4 puslapiuose, bet ne sitemap",
+     "severity": "Info",
+     "description": "Crawl rado /peter-bravvo.vcf (4 įeinančios) – failas, ne HTML; sitemap'e jo nereikia. Nenurodyta robots.txt – nekliudo.",
+     "recommendation": "Palikti.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "-"
+    },
+    {
+     "title": "Core Update rollout: sitemap ir lastmod keisti atsargiai",
+     "severity": "Info",
+     "description": "Google December 2026 Core Update vyksta/laukiama (CLAUDE.md): lastmod pridėjimas – techninis taisymas, ne turinio keitimas; saugu. Nekeisti URL struktūros.",
+     "recommendation": "Pridėti lastmod tik iš tikrų datų.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "-"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 76,
+   "weight": 23,
+   "what_works": [
+    "Kainos nuoseklios: svetainėje (120 HTML) yra tik trys eurų sumos – 1000 €, 200 €, 300 € – ir visos sutampa su src/faktai.json (price_evening 1000, price_hour 200, deposit_eur 300). Jokių kitų € sumų: 0. „400+“ renginių (46 puslapiai) ir „150+“ vestuvių (42 puslapiai) be nė vieno nesutampančio varianto.",
+    "Vaikų TV kanalo pavadinimo svetainėje nėra: grep site/ ir llms.txt/llms-full.txt = 0 atvejų; visur formuluotė „tarptautinis vaikų TV kanalas“. Pavadinimas yra tik aeo/rezultatai/2026-11-28.csv (AI atsakymų žurnalas, nepublikuojamas, bet repo viešas – žr. radinį 8).",
+    "Tikri patirties signalai: pirmas renginys 2013 m., TVP Wilno 2021–2023, Digi Media nuo 2021, 18 spaudos/vaizdo šaltinių /apie puslapyje ir Person.subjectOf, 3 tikri Google atsiliepimai su vardais ir nuoroda į visus 39 atsiliepimus (nuoroda visuose 120 puslapių).",
+    "Atsakymas pirma: straipsniuose po H1 eina 40–60 žodžių „lead“ su atsakymu (pvz. kainų straipsnyje kaina nuo 1000 €, 200 €/val., 300 € avansas); 72/72 Article turi abstract; FAQPage 108 puslapiuose, 0 klausimų, kurių nėra matomame tekste. Skyriai „Tinka, jei / netinka, jei“ – tinka ilgų klausimų atsakymams.",
+    "Skaitomumas geras: vid. sakinio ilgis straipsniuose LT 10,4, PL 11,3, RU 11,1, EN 13,3 žodžio. content_quality.py (heuristikos angliškos, indikatyviai): /vestuviu-vedejas 94, /apie 93, /diktorius 89, kainų straipsnis 84; AI-šablonų ir „filler“ rodiklis 0.",
+    "Draudžiamų žodžių („premium“, „exclusive“, „ekskliuzyvus“) 0; „geriausi/najlepsz/best“ pasitaiko tik bendruose patarimuose (7+3+7+9 puslapių), ne apie Piotrą. Gimimo metų/amžiaus nėra."
+   ],
+   "findings": [
+    {
+     "title": "DJ ir technikos formuluotė prieštarauja faktams: „mano komanda / savo komanda“ vs „patikimi kolegos“",
+     "severity": "High",
+     "description": "src/faktai.json / savininko faktai: DJ ir įranga – kolegos, atskira sąskaita. Paslaugų puslapiai taip ir sako („DJ ir įrangą rekomenduoju iš patikimų kolegų“, 13+ atvejų), bet 10 puslapių sako kitaip: /zinynas/kiek-kainuoja-vestuviu-vedejas („DJ, garsas ir šviesa – su mano komanda“), /en/guide/how-much-does-a-wedding-host-cost („my team“), /zinynas/vedejas-su-dj („savo komanda“), /en/guide/wedding-host-with-dj („his own team“, meta description), /pl/poradnik/wodzirej-z-dj („własnym zespołem“, meta description), /ru/sovety/vedushchij-s-dj („со своей командой“) ir keturi žinyno indeksai (/zinynas, /en/guide, /pl/poradnik, /ru/sovety). Tai klaidina pirkėją (kas atsakingas už DJ) ir keičia kainos supratimą.",
+     "recommendation": "Vienodinti visose 4 kalbose: „DJ ir technika – patikimi kolegos, atskira sąskaita“. Pataisyti src/turinys.py ir src/zinynas/z-*.json (vedejas-su-dj, kainos straipsniai), perbuildinti. Dalį meta description pataiso fixes/04 CSV (3 eilutės).",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -rniE 'su mano komanda|savo komand|own team|my team|własnym zespołem|своей командой' site/ = 0"
+    },
+    {
+     "title": "/apie ir „apie“ meta aprašai: „Bravvo Band nuo 2013“ prieštarauja turiniui „2012“",
+     "severity": "Medium",
+     "description": "Meta description /apie, /pl/o-mnie, /ru/obo-mne, /en/about sako „Bravvo Band nuo/od/с/since 2013“, o to paties puslapio tekste: „2012 m., po savo vestuvių, su draugu Janu įkūrėme grupę BRAVVO BAND“; faktai: grupė 2012–2013, pirmas renginys 2013. 2013 yra pirmo renginio metai, ne grupės įkūrimo.",
+     "recommendation": "Meta aprašuose rašyti „Bravvo Band 2012–2013, pirmas renginys 2013“ arba „vedėjas nuo 2013“. 4 kalbos × 1 puslapis.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c 'nuo 2013\\|od 2013\\|since 2013\\|с 2013' apie/index.html = 0"
+    },
+    {
+     "title": "Kliento pavadinimas „Znad Wilii“ svetainėje (nėra leistinų išimčių sąraše)",
+     "severity": "Medium",
+     "description": "Savininko taisyklė: klientų-firmų pavadinimų nerodyti; išimtys tik Digi Media, darželis „Kaštonas“, Antakalnio pradinė mokykla. „Znad Wilii“ (radijas) minimas 8 puslapiuose: /diktorius, /pl/lektor, /en/voice-over, /ru/diktor ir 4 žinyno straipsniuose apie įgarsinimą (src/zinynas/z-igarsinimas.json, src/turinys.py). Compensa (8 puslapiai) yra faktų sąraše prie koncertų, todėl čia nežymima. Ar yra Znad Wilii sutikimas – nepatikrinta.",
+     "recommendation": "Paklausti savininko (taip/ne). Jei ne – pakeisti į „lenkiškai kalbantis radijas“ ir perbuildinti.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -rl 'Znad Wilii' site/ = 0 arba savininko „taip“"
+    },
+    {
+     "title": "Išsilavinimas (KUL Liublinas, ekonomikos magistras) – nėra patvirtintų faktų sąraše",
+     "severity": "Low",
+     "description": "/apie, /pl/o-mnie, /ru/obo-mne, /en/about (4 puslapiai) ir Person.alumniOf visuose 120 puslapių teigia: ekonomikos magistras, Liublino katalikiškasis universitetas (KUL). Šio fakto nėra src/faktai.json ir savininko faktų sąraše; spaudos šaltiniuose patvirtinimo nepatikrinau. Nepatikrinta.",
+     "recommendation": "Gauti savininko patvirtinimą; jei tiesa – įrašyti į faktai.json, kad faktas turėtų vieną šaltinį; jei ne – pašalinti iš teksto ir Person schemos.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "src/faktai.json turi 'education' arba teiginys pašalintas"
+    },
+    {
+     "title": "Straipsniuose nėra matomo autoriaus ir datos; Article datos – build data",
+     "severity": "Medium",
+     "description": "72 straipsniai (18×4 kalbos): matomo „Autorius / Atnaujinta“ bloko 0. Schema: datePublished = dateModified = 2026-11-25 visiems 72 (src/build2.py:494 naudoja BUILD_DATE), t. y. kiekvieno build metu pasikeis, nors turinys ne. Google ir AI sistemos naudoja datą šviežumo vertinimui; netikra data silpnina E-E-A-T.",
+     "recommendation": "Laikyti tikrą publikavimo datą kiekvieno straipsnio JSON (z-*.json) ir rodyti matomai „Parašė Piotr Andrzejewski · atnaujinta <data>“; dateModified keisti tik keičiant tekstą.",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "72 Article turi skirtingas datePublished ir matomą bylinę"
+    },
+    {
+     "title": "Plonesni puslapiai (<300 žodžių): balso paslaugos, rajono straipsniai, kontaktai",
+     "severity": "Medium",
+     "description": "Paslaugų puslapių (32) mediana 338 žodžiai, 8 puslapiai <300: /diktorius 206, /ru/diktor 215, /pl/lektor 217, /en/voice-over 229, /isleistuviu-vedejas 281, /ru/vedushchij-vypusknoj 293 ir kt. Straipsniai (72): 11 <300, trumpiausi – „Renginių vedėjas Vilniaus rajone“ 186 (LT) / 198 (RU) / 210 (PL) / 215 (EN) ir „Vedėjas su DJ“ ~220. Kontaktai 158–187 (normalu). Crawl: thin_pages_under_300w = 6 URL. Nors dalis žodžių yra bendras šablonas, unikalaus teksto čia dar mažiau.",
+     "recommendation": "Papildyti /diktorius (4 kalbos) 150–250 žodžių: kaip vyksta įrašas, terminai, pavyzdžiai, FAQ apie kainą; rajono straipsnį praplėsti renginių sąrašu (Rudamina, Nemenčinė, Kabiškės) su šaltiniais iš faktai.json press; nekurti naujų skaičių.",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "wc >=300 šiems 8+4 URL"
+    },
+    {
+     "title": "Paslaugų puslapių šablonas: ~30–40 % bendro teksto, identiški H2",
+     "severity": "Medium",
+     "description": "8 LT paslaugų puslapių 5-žodžių šinglų Jaccard tarp porų 0,12–0,41 (didžiausia: /krikstynu-vedejas ↔ /koncertu-svenciu-vedejas 0,41; /vestuviu ↔ /jubiliejaus 0,39; /isleistuviu ↔ /koncertu 0,40). Tai ne dublikatai, bet visi puslapiai turi tuos pačius H2 („Ką gausite“, „Kainos“, „Kaip vyksta“, „Dažni klausimai“) ir tuos pačius blokus (kainos, 4 žingsniai, kontaktų forma). Tie patys 3 Google atsiliepimai kartojasi pradžios ir vestuvių puslapiuose. Du puslapiai (/pristatymu-konferenciju-vedejas ir /imoniu-renginiu-vedejas) dalijasi 0,39 – turinio persidengimas tarp „įmonių“ ir „pristatymų“.",
+     "recommendation": "Kiekvienam puslapiui 150+ žodžių tik jam būdingo turinio: tipiniai klausimai, programos pavyzdys (be išgalvotų skaičių), tinka / netinka. H2 pervadinti su raktažodžiu („Kiek kainuoja vestuvių vedėjas“). Rodyti skirtingus atsiliepimus pagal renginio tipą (tik tikrus).",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "Jaccard tarp paslaugų porų <0,30"
+    },
+    {
+     "title": "Terminas „konferansas“ vs „konferansjė“ nenuoseklus LT",
+     "severity": "Low",
+     "description": "Paslaugų puslapiuose ir 13 puslapių – „Konferansas 200 €/val.“; /zinynas ir 4 straipsniuose (pvz. /zinynas/kiek-kainuoja-vestuviu-vedejas meta description) – „konferansjė 200 €/val.“. Kaina ta pati, terminas skiriasi.",
+     "recommendation": "Pasirinkti vieną terminą (pvz. „vedėjo darbas valandomis (konferansas)“) ir naudoti visur.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -rc 'konferansjė' site/ = 0 (arba atvirkščiai)"
+    },
+    {
+     "title": "Kitų kalbų atsiliepimai ir šaltinių pavadinimai EN/RU/PL puslapiuose be vertimo",
+     "severity": "Low",
+     "description": "Atsiliepimai (LT/PL originalai) ir YouTube pavadinimai rodomi originalo kalba visose kalbų versijose; /en turi 42 LT ir 13 PL specifinių raidžių, /en/about 52+20 (spaudos antraštės). Ar originalo blokai pažymėti lang atributu – nepatikrinta. Tai normalu citatoms, bet AI/ paieškos sistemoms geriau su lang atributu.",
+     "recommendation": "Pridėti lang=\"lt|pl\" ant citatų ir šaltinių nuorodų; prie EN/RU pridėti trumpą vertimo eilutę.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "citatų elementai turi lang atributą"
+    },
+    {
+     "title": "AI atsakymų žurnale (viešame repo) minimas vaikų TV kanalo pavadinimas",
+     "severity": "Low",
+     "description": "aeo/rezultatai/2026-11-28.csv turi žodį, kurį CLAUDE.md draudžia viešinti (sutartis konfidenciali). Svetainėje (site/) jo nėra, bet peter-bravvo-svetaine yra viešas repo.",
+     "recommendation": "Pašalinti / užmaskuoti eilutę CSV ir peržiūrėti aeo_bot.py, kad promptų/atsakymų žurnale pavadinimo nebūtų (git istorija lieka – jei sutartis griežta, svarstyti istorijos valymą).",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -rli '[vaikų TV kanalas]' . (be .git) = 0"
+    },
+    {
+     "title": "AI citavimo parengtis: papildomi patobulinimai",
+     "severity": "Info",
+     "description": "Jau yra: lead su atsakymu, FAQ, abstract, llms.txt, AI robotai leidžiami robots.txt. Trūksta: matomo „Trumpai“ bloko paslaugų puslapiuose (40–60 žodžių atsakymas „Kiek kainuoja / kokiomis kalbomis / kaip rezervuoti“) ir lentelės „kaina – kas įeina“ kaip tikros HTML lentelės (nepatikrinta ar yra).",
+     "recommendation": "Pridėti „Trumpai“ bloką ir kainų lentelę 8 paslaugų puslapiuose × 4 kalbos; naudoti tik faktai.json skaičius.",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "paslaugų puslapiuose yra <table> arba <dl> su kaina"
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 80,
+   "weight": 20,
+   "what_works": [
+    "Unikalumas: 120 puslapių = 120 unikalių title, 120 unikalių description, 120 unikalių H1; 0 trūkstamų; kiekvienas puslapis turi lygiai 1 H1 (crawl + lokalus patikrinimas).",
+    "Kalbos ir hreflang: <html lang> sutampa su kelio prefiksu 120/120 (30 LT, 30 PL, 30 RU, 30 EN); kiekvienas puslapis turi 4 hreflang + x-default, savarankišką canonical su „/“ gale (120/120); hreflang abipusiai ir sutampa su sitemap (0 skirtumų).",
+    "Nuorodų grafas: 0 našlaičių, 0 nutrauktų vidinių nuorodų, 0 nukreipimų grandinių (crawl: 121 URL, visi 200); gylis nuo kalbos pradžios ≤2 paspaudimai (LT: 14 puslapių 1 lygyje, 51 – 2, 54 – 3 per kalbų perjungiklį).",
+    "Title dažniausiai tinkamo ilgio: 91 iš 120 ≤60 simb.; 111 iš 120 description ≤155; 0 description <70."
+   ],
+   "findings": [
+    {
+     "title": "29 title >60 simbolių, 9 description >155",
+     "severity": "Medium",
+     "description": "Title >60: LT 10, PL 6, RU 6, EN 7 = 29 puslapių. Blogiausi – pradžios puslapiai: / 83, /ru 81, /en 80, /pl 75; /pristatymu-konferenciju-vedejas 72; /ru/sovety/vedushchij-vilnyusskij-rajon 71; /pl/poradnik/wodzirej-rejon-wilenski 75 (description 184). Description >155: 9 (aukščiausi 190 /en/guide/event-host-vilnius-district, 184, 174, 170). SERP’e tai nukirpta, svarbiausia (marka, vieta, kaina) gali dingti.",
+     "recommendation": "Pritaikyti fixes/04-titles-and-descriptions.csv (31 eilutė, visi new_title ≤60, new_description ≤155, tik faktai iš faktai.json). Pradžios puslapiams pirmenybė.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "python: max(len(title))<=60 ir max(len(desc))<=155 site/ HTML"
+    },
+    {
+     "title": "Paslaugų puslapiai nenurodo vietos (Vilnius) – tik vestuvių",
+     "severity": "Low",
+     "description": "LT paslaugų title: „Vestuvių vedėjas Vilniuje – …“ (taip), bet /imoniu-renginiu-vedejas, /jubiliejaus-vedejas, /krikstynu-vedejas, /isleistuviu-vedejas, /diktorius – be vietos („… – Peter Bravvo“). Paieškos „renginių vedėjas Vilniuje“ tipo ketinimas. Pastaba: Core Update rollout metu masinių title keitimų vengti – taikyti tik 04 CSV (ilgio taisymai) arba po rollout pabaigos + 14 d. (CLAUDE.md Core Update taisyklė).",
+     "recommendation": "Po rollout įvertinti „… Vilniuje“ pridėjimą 5 LT paslaugų puslapiuose (ir atitikmenis PL/RU/EN); tik jei telpa ≤60.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "title turi „Vilni“/„Wilno“/„Вильнюс“/„Vilnius“"
+    },
+    {
+     "title": "Paslaugų puslapiai nenuorodo į žinyno straipsnius; straipsniai gauna 1 kontekstinę nuorodą",
+     "severity": "Medium",
+     "description": "Paslaugų/apie/kontaktų (40 per visas kalbas) puslapių nuorodų į straipsnius: 0. Kiekvienas iš 72 straipsnių turi 4 įeinančias nuorodas = žinyno indeksas + 3 kalbų perjungiklio nuorodos, t. y. 1 kontekstinė nuoroda kalbai. Iš straipsnio išeina po 3 nuorodas į kitus straipsnius ir 12 į paslaugas. Pradžios puslapis į žinyną veda 1 nuoroda (antraštės meniu „Žinynas“). Žinynas yra pagrindinis AI/ilgų klausimų turinys, todėl vidinis svoris per mažas.",
+     "recommendation": "Kiekviename paslaugų puslapyje bloką „Skaitykite daugiau“ su 3–4 susijusiais straipsniais (vestuvių → kiek kainuoja, kaip išsirinkti, tradicijos, vedėjas su DJ); straipsniuose po 3→5–6 susijusių nuorodų. Tai nauji tekstai nekeičia struktūros.",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "paslaugų puslapiai turi ≥3 nuorodas į straipsnius; straipsniai ≥4 įeinančios kontekstinės"
+    },
+    {
+     "title": "Nuorodų „anchor“ tekstai: ilgi sujungti arba bendri",
+     "severity": "Low",
+     "description": "Pradžios kortelių nuorodos yra vienas anchor su pavadinimu + aprašu + „→“ (pvz. „Pristatymai ir konferencijos Kai įmonė pristato produktą konferencijoje, parodoje…“ ~150 simb.). Bendri: „YouTube: Bravvo BAND →“ (40×), „Google“ (3 atsiliepimų nuorodos viename puslapyje, visi tekstas „Google“), „Daugiau apie šią šventę: Vestuvės →“ (10×/kalbą), „Sekite Piotrą“ (30×/kalbą), „Parašykite – atsakau tą pačią arba kitą dieną“ kaip H2 ir nuoroda. Aprašomų anchor nėra.",
+     "recommendation": "Anchor = paslaugos pavadinimas („Vestuvių vedėjas“), aprašas – už nuorodos teksto; atsiliepimų nuorodoms „Atsiliepimas: <vardas>, <renginys>“.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "anchor tekstų ilgis ≤60 ir be pasikartojančių „Google“"
+    },
+    {
+     "title": "Šablono H2 yra CTA, ne temos antraštės",
+     "severity": "Low",
+     "description": "Visuose 120 puslapių paskutiniai du H2: „Parašykite – atsakau tą pačią arba kitą dieną“ ir „Sekite Piotrą“ (ir atitikmenys PL/RU/EN). Tokie H2 neturi raktažodžių ir sunaikina antraščių konspektą (AI ekstraktoriai, ekrano skaitytuvai). Straipsniuose H2 skaičius 6–10 (gerai); paslaugų puslapiuose 7–9 iš kurių 4 identiški.",
+     "recommendation": "CTA ir socialinius blokus iš H2 pakeisti į <p class=\"h\"> arba H3; paslaugų H2 su raktažodžiu.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "H2 sąrašas be „Sekite Piotrą“/„Parašykite…“"
+    },
+    {
+     "title": "Hero paveikslėlis straipsniuose be alt",
+     "severity": "Low",
+     "description": "Pvz. /zinynas/kiek-kainuoja-vestuviu-vedejas: <img src=\"../../foto/h/p33.webp\" alt=\"\" width=\"1000\"> (alt tuščias; crawl images_missing_alt=0 nes tuščias laikomas dekoratyviu). Dekoratyvus tinka, bet Person schema pati naudoja tą pačią nuotrauką su caption „Renginių vedėjas Peter Bravvo“. Nepatikrinta ar visi straipsniai taip.",
+     "recommendation": "Jei nuotrauka reikšminga – alt „Peter Bravvo veda vestuves“ (be raktažodžių kimšimo); jei dekoratyvi – palikti.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "img alt netuščias ten, kur nuotrauka turinio dalis"
+    },
+    {
+     "title": "Aprašomųjų puslapių (kontaktai) plonas turinys – normalu, bet be vietos duomenų",
+     "severity": "Info",
+     "description": "/kontaktai 158, /pl/kontakt 161, /ru/kontakty 164, /en/contact 187 žodžiai. Be fizinio adreso (taip ir turi būti pagal taisykles – namų adreso viešinti negalima).",
+     "recommendation": "Palikti kaip yra; pridėti „Dirbu Vilniuje ir visoje Lietuvoje, vykstu į Latviją, Lenkiją…“ (faktas iš faktai.json/apie).",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "-"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 74,
+   "weight": 10,
+   "what_works": [
+    "Visi 120 puslapių turi validų JSON-LD (0 parsinimo klaidų); vienas @graph, nuoseklūs @id: #person, #service, #website, #video-portret, puslapio #webpage / #faq / #article.",
+    "Tipai: Person 120, ProfessionalService 120, WebSite 120, BreadcrumbList 116 (trūksta tik 4 kalbų pradžios – normalu), FAQPage 108, WebPage 104, Article 72, VideoObject 236 (be dublių vienetų: 15 unikalių), Service 32, Event 48 (16 puslapių × 3), AboutPage/ContactPage/CollectionPage/ProfilePage po 4.",
+    "Jokių išgalvotų skaičių: aggregateRating/review nėra (kaip reikalauja taisyklė); kainos tik „nuo 1000 €“ (Service.offers.priceSpecification.minPrice=1000) ir ProfessionalService.priceRange „200–1000+ €“ – sutampa su faktai.json. FAQPage klausimai 100 % matomi puslapyje (0 neatitikimų). Balsų paslaugos (/diktorius) neturi offers – kaina „pagal tekstą“, nieko neišgalvota.",
+    "Person turi sameAs (6), contactPoint su telefonu/el. paštu, knowsLanguage, subjectOf su spaudos šaltiniais, jobTitle; namų adreso, gimimo metų, ID – nėra (taisyklės laikomasi)."
+   ],
+   "findings": [
+    {
+     "title": "VideoObject be uploadDate: 20 egzempliorių (2 vaizdo įrašai)",
+     "severity": "Medium",
+     "description": "Iš 236 VideoObject 20 neturi uploadDate (Google privalomas laukas): CO SIĘ DZIEJE odc. 52 (youtube znb1ARwL58M) – 16 puslapių; Joninės Rudaminoje 2024 (yxIZjIzUVbc) – 4 puslapiai (/, /pl, /ru, /en). Dar 116 egz. be contentUrl ir duration (14 papildomų YouTube klipų turi tik embedUrl; thumbnailUrl yra) – Google toleruoja embedUrl, bet duration/contentUrl rekomenduojami.",
+     "recommendation": "Įrašyti tikras YouTube publikavimo datas (YouTube Studio / watch puslapis; šiame audite nepatikrinta – tik skaitymas be YouTube užklausų) į src/faktai.json ir build2.py; duration pridėti iš YouTube arba praleisti.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "python: visi VideoObject turi uploadDate"
+    },
+    {
+     "title": "VideoObject #video-portret visuose 120 puslapių, įskaitant puslapius be to vaizdo įrašo",
+     "severity": "Medium",
+     "description": "Portret własny vaizdo įrašas (mDnUXkfjIyk) pateiktas JSON-LD kiekviename iš 120 puslapių; straipsnyje /zinynas/kiek-kainuoja-vestuviu-vedejas jo identifikatorius pasikartoja 5× tik schemoje (iframe=0, matomo įterpimo nėra), t. y. schema aprašo turinį, kurio puslapyje nematyti – tai prieštarauja Google video gairėms. Taip pat uploadDate = 2026-04-20 ir duration PT5M: nepatikrinta (data vėlesnė nei TVP straipsnio ir spaudos šaltinių laikas; ar tai tikra įkėlimo data – nežinoma).",
+     "recommendation": "Video schemą dėti tik ten, kur vaizdo įrašas matomas (pradžia, /apie, paslaugų puslapiai); uploadDate/duration patikrinti pagal YouTube.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "VideoObject.embedUrl yra puslapio HTML kaip iframe/nuoroda"
+    },
+    {
+     "title": "Article datePublished = dateModified = build data (2026-11-25), 72 straipsniai",
+     "severity": "Medium",
+     "description": "Visi 72 Article turi datePublished 2026-11-25 ir dateModified 2026-11-25 (src/build2.py:494 BUILD_DATE). Nėra Article.image (72/72) – Google rekomenduojamas laukas. author ir publisher abu = #person (leistina, bet publisher geriau Organization arba išjungti).",
+     "recommendation": "Saugoti tikras datas straipsnio JSON; pridėti image (1200 px). Žr. content.md radinį „matomas autorius ir data“.",
+     "effort": "Vidutinis",
+     "surface": "Codebase/CMS",
+     "verify_check": "72 Article turi skirtingas datePublished ir image"
+    },
+    {
+     "title": "Event: tik metų/mėnesio startDate, nėra endDate/eventStatus/image/description; performerIn #event-1..3 nuorodos be apibrėžimo 104 puslapiuose",
+     "severity": "Medium",
+     "description": "3 Event (Joninės Rudaminoje 2024 startDate \"2024-06\", Kalėdų eglės įžiebimas Nemenčinėje 2019 startDate \"2019\", Miss Polka Litwy 2019 \"2019\"). Google Event rich result reikalauja pilnos startDate (YYYY-MM-DD) ir dalyvavimo formos; 48 Event trūksta endDate, eventStatus, image, description. Be to, Person.performerIn nurodo #event-1..3 visuose 120 puslapių, bet pačių Event mazgų yra tik 16 puslapių (/, /apie, 8 paslaugų) – 104 puslapiai turi nuorodą į neegzistuojantį @id. Tai praeities renginiai – rich result nesitikima, tai tik subjekto signalai.",
+     "recommendation": "Arba sumažinti iki Person.subjectOf (CreativeWork), arba pilnas Event su tikra data ir vieta; performerIn dėti tik ten, kur Event apibrėžtas.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "visi @id nuorodos išsprendžiamos viename @graph"
+    },
+    {
+     "title": "Neišspręstos @id nuorodos: Article.isPartOf → žinyno indekso #webpage",
+     "severity": "Low",
+     "description": "72 straipsniai (/zinynas/*, /pl/poradnik/*, /ru/sovety/*, /en/guide/*) turi isPartOf: .../zinynas/#webpage (ir atitikmenys), bet to mazgo straipsnio puslapyje nėra (apibrėžtas tik indekso puslapyje). Tai leistina schema.org (nuorodos į kitą puslapį), Google nenaudoja; nepaklaidina.",
+     "recommendation": "Palikti arba pakeisti į {\"@type\":\"CollectionPage\",\"@id\":…,\"url\":…} inline.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "-"
+    },
+    {
+     "title": "ProfessionalService: nėra address / geo / openingHours / image; priceRange nestandartinis",
+     "severity": "Low",
+     "description": "120/120 ProfessionalService be address, geo, openingHours, image. Taip ir turi būti viešam adresui (namų adreso viešinti draudžiama); tai paslaugų (service-area) verslas, bet Google LocalBusiness rekomenduoja address – vietoj to naudoti tik areaServed (jau yra: Vilnius, Lithuania). priceRange „200–1000+ €“ – Google tikisi „€€“ arba skaitmenų intervalo; šis variantas prasmingas, bet nestandartinis. Pačios ProfessionalService.alternateName turi reklaminius šūkius („Svajonių vestuvių vedėjas“), kurie nėra vardai.",
+     "recommendation": "alternateName palikti tik tikrus vardus (Piotr Andrzejewski, Peter Bravo, Bravvo Band); šūkius į slogan/description. image – pridėti logotipą/nuotrauką. Neįrašinėti namų adreso.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "alternateName neturi šūkių"
+    },
+    {
+     "title": "Person.knowsAbout – šūkiai, ne temos; jobTitle angliškai LT puslapiuose",
+     "severity": "Low",
+     "description": "Person.knowsAbout turi 14 reikšmių, iš kurių 6 yra šūkiai („Svajonių vestuvių vedėjas“, „Vedėjas, kuris tampa draugu“, „Partneris renginių agentūroms“…). jobTitle visuose kalbų puslapiuose turi „TV presenter“, „Voice-over artist“ angliškai (LT/PL/RU puslapiuose). Tai silpnina subjekto (entity) aiškumą AI sistemoms.",
+     "recommendation": "knowsAbout = temos (vestuvių vedimas, įmonių renginiai, balso darbai, dvikalbis vedimas); jobTitle lokalizuoti kiekvienai kalbai.",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "knowsAbout be šūkių"
+    },
+    {
+     "title": "Service.offers nepilnas (be price)",
+     "severity": "Info",
+     "description": "Service.offers: {priceCurrency:EUR, priceSpecification:{minPrice:1000}} – nėra price; Service nėra Google rich result tipas, todėl poveikio nėra; 4 balso paslaugų puslapiai offers neturi (kaina pagal tekstą – gerai).",
+     "recommendation": "Palikti. Jei norima Product snippet – netinka (paslauga, ne produktas).",
+     "effort": "Mažas",
+     "surface": "Codebase/CMS",
+     "verify_check": "-"
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 90,
+   "weight": 10,
+   "what_works": [
+    "Lab matavimai (Playwright, Chromium, be tinklo ribojimo; sandbox proxy) - mobilus iPhone 13, DSF 1: LCP 0,80-1,13 s, FCP 0,61-1,13 s, CLS 0 visuose 4 puslapiuose (/, /vestuviu-vedejas/, /pl/, /zinynas/).",
+    "Dokumentas 16,6-18,4 KB (gzip), visas puslapis mobiliuoju 119-343 KB, 3-9 užklausos; nėra JS bibliotekų iš išorės.",
+    "LCP elementas - hero nuotrauka (foto/h/p19.webp 100 KB, 1000x1500, fetchpriority=high, width/height nurodyti).",
+    "Jokių CLS šuolių (mobilus 0; desktop 0-0,0115).",
+    "Ekrano kopijos: screenshots/{home,vestuviu,pl}-{desktop,mobile}-atf.png. Skaitomumas geras, tamsus fonas, didelis kontrastas, 390 px plotyje nėra horizontalaus slinkimo (scrollWidth=viewport visuose 6 rodiniuose).",
+    "viewport meta nurodytas; kūno šriftas 16 px mobiliu / 17 px desktop; 0 elementų su <12 px tekstu.",
+    "Pagrindiniai CTA mygtukai (Skambinti, WhatsApp, Užklausa datai) pakankamo dydžio, matomi viršutinėje dalyje mobiliame."
+   ],
+   "findings": [
+    {
+     "title": "Nėra lauko duomenų (CrUX/GSC)",
+     "severity": "Info",
+     "description": "Šis vertinimas - tik laboratorinis (vienas paleidimas, 3,5 s po load, sandbox tinklas). CrUX/GSC Core Web Vitals duomenys nepatikrinti: tikėtina, mažas srautas, tad ir CrUX gali nebūti.",
+     "recommendation": "Patikrinti GSC -> Core Web Vitals ir PageSpeed; galimas skriptas crux_history.py.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GSC ataskaita 'Core Web Vitals' arba crux_history.py."
+    },
+    {
+     "title": "Render-blokuojantis Google Fonts CSS iš trečiosios pusės (3 šeimos)",
+     "severity": "Low",
+     "description": "Visuose puslapiuose <link rel=stylesheet href=fonts.googleapis.com/css2?family=Cormorant+Garamond...&Manrope...&Unbounded...&display=swap> (1,1 KB CSS, tačiau papildomas DNS/TLS į fonts.googleapis.com ir fonts.gstatic.com). Šriftų failų baitai NEPATIKRINTI: sandbox proxy nepraleido fonts.gstatic.com (resource timing rodo 0 woff). Mobiliame TTFB 442-862 ms (CDN hcdn).",
+     "recommendation": "Savarankiškai talpinti (self-host) 3 šeimų woff2 su preload ir font-display:swap (jau yra), arba nukirpti nenaudojamus svorius (Unbounded 5 svorių). Privatumo pliusas ir GDPR.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network: nėra užklausų į fonts.googleapis.com; šriftai iš peterbravvo.lt."
+    },
+    {
+     "title": "TTFB nestabilus: 246-863 ms",
+     "severity": "Low",
+     "description": "Mobilus: / 442 ms, /pl/ 858 ms, /zinynas/ 862 ms; desktop: / 863 ms, /vestuviu-vedejas/ 246 ms. Hostinger CDN (x-hcdn-cache-status: DYNAMIC - HTML nekešuojamas edge). Vienas paleidimas, todėl išvada preliminari.",
+     "recommendation": "Jei kartosis: Hostinger CDN cache taisyklė statiniam HTML (Cache-Control: public, max-age=300).",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -sI | grep -i cache; x-hcdn-cache-status: HIT."
+    },
+    {
+     "title": "/vestuviu-vedejas/ įkelia 8 galerijos nuotraukas 343 KB (mobiliu)",
+     "severity": "Low",
+     "description": "Mobilus /vestuviu-vedejas/: 9 užklausos, 323 KB nuotraukų: 1 hero 107 KB + po ~34-38 KB galerijos nuotraukos (g/p32 38 KB, p29 37 KB, p23 37 KB...). Visos su loading=lazy; LCP 0,80 s - problema nedidelė.",
+     "recommendation": "Palikti; galima pridėti srcset mažesniems ekranams.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Total transfer < 300 KB mobiliu."
+    },
+    {
+     "title": "Nedideli paspaudimo taikiniai mobiliu: 30-31 iš 56-63 elementų <44 px",
+     "severity": "Medium",
+     "description": "iPhone 13 emuliacija (390x664): / - 31 iš 63 taikinių mažesni nei 44 px. Svarbiausi: kalbų perjungiklis LT 32x24, PL 33x24, RU 36x24, EN 35x24 px; nuoroda 'Peter Bravvo' (logotipas) 139x18; 'Google' nuorodos 42x18 (x3); 'Pereiti prie turinio' 131x26; kategorijų nuorodos 36 px aukščio. Pagal WCAG 2.2 (2.5.8) minimumas 24x24 - kalbų perjungiklis ties riba, kitos nuorodos 18 px - žemiau. Duomenys: raw/visual.json.",
+     "recommendation": "Padidinti kalbų perjungiklio ir logotipo nuorodos paspaudimo zoną iki min. 44x44 (padding), 'Google' nuorodoms - min-height 44 px.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "visual.json: smallCount <10 mobiliu; kalbų perjungiklis >=44x44."
+    },
+    {
+     "title": "Daleles (balionai, konfeti) dengia tekstą ir kalbų perjungiklį",
+     "severity": "Low",
+     "description": "Ekrano kopijose home-desktop-atf.png ir home-mobile-atf.png: balionai ir konfeti kerta antraštę, pastraipą ir mobiliame - mėlynas balionas uždengia 'EN' kalbos perjungiklį (390 px). <canvas class=globe> turi pointer-events:none, tačiau canvas class=scene turi pointer-events:auto (z-index -2) - po turiniu, todėl paspaudimų neblokuoja. Tai dekoratyvinė animacija; skaitomumui įtaka maža, bet matoma vienkartinėse ekrano kopijose.",
+     "recommendation": "Mobiliame sumažinti dalelių skaičių arba nepiešti virš antraštės zonos; prefers-reduced-motion palaikymas - nepatikrintas.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Vizualus patikrinimas: EN perjungiklis neuždengtas."
+    },
+    {
+     "title": "Dubliuotas tekstas 'atsiliepimų Google Google atsiliepimai'",
+     "severity": "Low",
+     "description": "home-desktop-atf.png: '39 atsiliepimų Google  Google atsiliepimai →' - 'Google' pasikartoja du kartus eilutėje.",
+     "recommendation": "Sutrumpinti iki '39 atsiliepimai Google' + viena nuoroda.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Vizualiai ir H1 srities tekstas."
+    },
+    {
+     "title": "Slapukų juosta gyvoje svetainėje nerodoma - užstojimo patikrinti negalima",
+     "severity": "Info",
+     "description": "Playwright: 0 position:fixed elementų, gyvas HTML be 'consent'. Žr. technical findings (ga4_id tuščias). Užstojimo (obstruction) patikra nepatikrinta - juostos nėra.",
+     "recommendation": "Po GA4 įjungimo pakartoti: patikrinti, kad juosta nedengia CTA ir nesukelia CLS.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Ekrano kopija po ga4_id įrašymo."
+    },
+    {
+     "title": "Tekstas ant tamsios hero nuotraukos: kontrastas nematuotas",
+     "severity": "Info",
+     "description": "Vizualiai antraštė ir pastraipa skaitomi, tačiau WCAG kontrasto santykis ant nuotraukos fono nesumatuotas (nepatikrinta).",
+     "recommendation": "Patikrinti su axe/Lighthouse a11y.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Lighthouse accessibility >=90."
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 70,
+   "weight": 10,
+   "what_works": [
+    "robots.txt sąmoningai leidžia GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot",
+    "llms.txt + llms-full.txt, Lighthouse pass",
+    "Turinys pasiekiamas be JS (~704 žodžiai)",
+    "FAQPage, Person, ProfessionalService, VideoObject JSON-LD; hreflang 4 kalbos",
+    "Vaikų TV kanalas svetainėje ir llms.txt nepavadintas (tik „tarptautinis vaikų TV kanalas“)",
+    "Visi 3 P0 pass (SSR, robots, AI grupės)",
+    "llms.txt pass; 404 teisingi (ne catch-all)",
+    "Semantiniai landmark'ai, vienas H1, lang atributai, aria-label video mygtukams",
+    "Statinė svetainė – nėra JS priklausomybės turiniui",
+    "Vestuvių puslapis struktūruotas: Ką gausite → atsiliepimai → kainos → procesas → DUK → forma",
+    "Aiškios kainos 'nuo' ir avansas (ko dauguma katalogo vedėjų neturi)",
+    "Keturių kalbų versijos kiekvienam intent'ui",
+    "Service-area modelis teisingas: svetainėje ir schemoje nėra viešo adreso",
+    "Telefonas/vardas vienodi svetainėje, JSON-LD, llms.txt",
+    "GBP 5.0 (39 atsiliepimai, pagal užduotį/faktai.json)",
+    "Citatos su vardu, tipu, metais, nuoroda į Google",
+    "Visi 7 paslaugų tipai × 4 kalbos + 15 gidų × 4 kalbos",
+    "121/121 puslapių 200, 0 dublikatų title/description/H1, 0 sugedusių nuorodų, 0 našlaičių",
+    "Kainų ir dvikalbių vestuvių atsakymai atitinka realius PAA"
+   ],
+   "findings": [
+    {
+     "title": "peterbravvo.lt nerandama nė vienoje iš 6 paieškų (net pagal vardą)",
+     "severity": "high",
+     "description": "WebSearch 2026-12-15: 0/6 (LT, PL, RU, EN, vardas, kaina). Tas pats kaip 12-02. Dominuoja paslaugos.lt.",
+     "recommendation": "GSC (domeno) patvirtinimas + sitemap pateikimas, Bing Webmaster + IndexNow, 3–5 išorinės nuorodos (paslaugos.lt, UwB, GBP svetainės laukas). Pakartoti 2027-01-14.",
+     "effort": "M",
+     "surface": "Off-Site Accounts",
+     "verify_check": "site:peterbravvo.lt Google'e ir GSC 'URL inspection' = indexed; paieška 'Peter Bravvo' rodo domeną"
+    },
+    {
+     "title": "Nėra vieno sujungiančio entiteto šaltinio (Wikidata/LinkedIn/paslaugos.lt)",
+     "severity": "medium",
+     "description": "JSON-LD sameAs turi tik IG/FB/YT/GBP. Vardų variantai (Bravvo/Bravo/Andrzejewski/Andžejevskis) išsklaidyti; UwB puslapyje 'Peter Bravo'.",
+     "recommendation": "Pridėti paslaugos.lt profilį ir (kai bus 2+ nepriklausomi šaltiniai) Wikidata; po to papildyti sameAs. UwB prašyti pataisyti į 'Bravvo' ir pridėti nuorodą.",
+     "effort": "M",
+     "surface": "Off-Site Accounts",
+     "verify_check": "JSON-LD sameAs turi ≥1 nepriklausomą katalogą/enciklopediją; UwB puslapis turi 'Bravvo' ir href į peterbravvo.lt"
+    },
+    {
+     "title": "GBP ir vestuvesplius.lt nuorodos vedė ne į svetainę (2026-11-26 duomuo)",
+     "severity": "high",
+     "description": "AUDITAS.md: GBP svetainė = Instagram, skelbimas 111829 → senas mozello. Dabartinė būsena nepatikrinta šioje sesijoje.",
+     "recommendation": "Patikrinti ir pakeisti į https://peterbravvo.lt (savininkas, ~2 min).",
+     "effort": "S",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GBP profilyje 'Svetainė' = https://peterbravvo.lt; skelbimo nuoroda atsidaro į peterbravvo.lt"
+    },
+    {
+     "title": "llms.txt: 19 spaudos nuorodų be ':' pastabų",
+     "severity": "low",
+     "description": "agentic_check format_note_counts notes-without-colon: 19 (eil. ~132–150). Lighthouse pass, bet pastabos neskaitomos.",
+     "recommendation": "Generatoriuje (src/build2.py) formatuoti `- [t](url): aprašas`.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "agentic_check.py --json → llms.format_note_counts tuščias"
+    },
+    {
+     "title": "Kainų ir faktų teiginiai be nepriklausomo patvirtinimo puslapyje",
+     "severity": "medium",
+     "description": "'400+ renginių, 150+ vestuvių' tik savaime; spaudos nuorodos yra llms.txt, bet ne prie teiginių vestuvių puslapyje.",
+     "recommendation": "Prie vestuvių puslapio pridėti 'Spaudoje' eilutę su 2–3 faktai.json press nuorodomis (TVP Wilno, Kurier Wileński).",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "vestuviu-vedejas/index.html turi <a> į wilno.tvp.pl ir kurierwilenski.lt"
+    },
+    {
+     "title": "Citavimui tinkamas kainų/DUK turinys jau yra – bet AI jo nemato dėl indeksavimo",
+     "severity": "info",
+     "description": "FAQPage ir /zinynas/kiek-kainuoja-vestuviu-vedejas/ turi tiesioginį atsakymą; bot'as 1003 klausimai → 0 paminėjimų (AI_MATOMUMAS).",
+     "recommendation": "Nieko nekeisti turinyje (Google Dec 2026 core update rollout – tik klaidų taisymai); spręsti indeksavimą/nuorodas.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "Po indeksavimo: pakartoti 6 užklausas, žr. recheck +30 d."
+    },
+    {
+     "title": "Kontaktų forma – tik mailto/JS WhatsApp",
+     "severity": "medium",
+     "description": "`<form action=\"mailto:bravvoband@gmail.com\" method=post enctype=text/plain>`; WebMCP: 1 forma neanotuota; agentai be pašto kliento negali pateikti.",
+     "recommendation": "Palikti; pridėti matomą `tel:` ir `wa.me` nuorodas šalia formos (jei dar nėra visuose puslapiuose) ir `toolname`/`tooldescription` anotaciją – neprivaloma.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "agentic_check → webmcp-form-annotations nebe 'info'; kontaktų puslapyje yra <a href=\"tel:+37060703318\">"
+    },
+    {
+     "title": "Hero nuotrauka su tuščiu alt",
+     "severity": "low",
+     "description": "`<img src=../foto/h/p33.webp alt=\"\">` vestuvių puslapyje (LCP vaizdas).",
+     "recommendation": "Aprašyti alt: 'Renginių vedėjas Peter Bravvo' (kaip gale esančios galerijos).",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c 'alt=\"\"' site/vestuviu-vedejas/index.html = 0 (išskyrus dekoratyvines)"
+    },
+    {
+     "title": "Nėra Content-Signal ir markdown versijų",
+     "severity": "info",
+     "description": "Abu 'info', joks vartotojų agentas patvirtintai nenaudoja (įrankio pastaba).",
+     "recommendation": "Neprivaloma: `Content-Signal: search=yes, ai-input=yes, ai-train=no` – tik savininko sprendimas dėl mokymo; markdown – ne prioritetas.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "robots.txt turi Content-Signal eilutę (jei pasirinkta)"
+    },
+    {
+     "title": "Lighthouse agentic neišmatuotas",
+     "severity": "info",
+     "description": "Chromium nėra → nepatikrinta.",
+     "recommendation": "Paleisti ten, kur yra Chromium.",
+     "effort": "S",
+     "surface": "Hosting/DNS",
+     "verify_check": "lighthouse_agentic.py grąžina rezultatą"
+    },
+    {
+     "title": "SERP formatas – katalogai; asmeninė svetainė nepasirodo",
+     "severity": "high",
+     "description": "Visose 6 paieškose dominuoja paslaugos.lt kategorijos ir profiliai; asmeninių vedėjų svetainių snippet'uose nėra.",
+     "recommendation": "Sukurti paslaugos.lt (ir kitų katalogų) profilius – tekstai paruošti fixes/05; svetainę laikyti 'galutiniu patikinimu' (linkas iš profilio).",
+     "effort": "M",
+     "surface": "Off-Site Accounts",
+     "verify_check": "paslaugos.lt/…-profilis egzistuoja ir turi nuorodą į peterbravvo.lt"
+    },
+    {
+     "title": "Trūksta 'laisvos datos' ir paketų blokų",
+     "severity": "medium",
+     "description": "Auditas 11-26 #3,#5; vestuvių puslapyje kainų blokas tik 3 punktai (programa/konferansas/avansas).",
+     "recommendation": "Po rollout: 'Vedėjas'/'Vedėjas + DJ (partneris, atskira sąskaita)' paaiškinimas; faktas iš faktai.json: DJ/technika – kolegos, atskira sąskaita; neišgalvoti paketų kainų.",
+     "effort": "M",
+     "surface": "Codebase/CMS",
+     "verify_check": "vestuvių puslapyje yra eilutė apie datas WhatsApp"
+    },
+    {
+     "title": "Palyginamasis intent neatsakytas",
+     "severity": "low",
+     "description": "SERP vartotojas lygina; puslapis neturi 'Kaip išsirinkti vedėją' vidinės nuorodos į gidą (nepatikrinta).",
+     "recommendation": "Vidinė nuoroda iš vestuvių puslapio į /zinynas/kiek-kainuoja… ir dvikalbių vestuvių gidą.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "vestuvių puslapis linkuoja į abu gidus"
+    },
+    {
+     "title": "GBP svetainės laukas – senas duomuo: Instagram vietoj peterbravvo.lt",
+     "severity": "high",
+     "description": "AUDITAS.md 2026-11-26. Dabartinė būsena nepatikrinta (GBP neatidarytas).",
+     "recommendation": "Savininkas: GBP → Info → Svetainė = https://peterbravvo.lt (UTM nereikia).",
+     "effort": "S",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GBP puslapyje 'Svetainė' rodo peterbravvo.lt"
+    },
+    {
+     "title": "Katalogų citacijų minimum: paslaugos.lt nėra, vestuvesplius nuoroda sena",
+     "severity": "high",
+     "description": "paslaugos.lt – pagrindinis LT kanalas visose paieškose, profilio nėra.",
+     "recommendation": "Registracija paslaugos.lt (savininkas, tekstai fixes/05); vestuvesplius.lt skelbimo nuoroda → peterbravvo.lt.",
+     "effort": "M",
+     "surface": "Off-Site Accounts",
+     "verify_check": "paslaugos.lt profilis ir vestuvesplius nuoroda gyvi"
+    },
+    {
+     "title": "UwB paminėjime 'Peter Bravo' be nuorodos",
+     "severity": "medium",
+     "description": "BACKLINKAI.md #1 (DR 73).",
+     "recommendation": "Laiškas redaktoriui (tik savininkui leidus) dėl pataisos ir nuorodos – juodraštis fixes/05.",
+     "effort": "S",
+     "surface": "Off-Site Accounts",
+     "verify_check": "UwB puslapyje 'Bravvo' ir <a href=peterbravvo.lt>"
+    },
+    {
+     "title": "Vietinė schema be užsienio areaServed",
+     "severity": "low",
+     "description": "JSON-LD areaServed: Vilnius, Lithuania; faktai.json: Latvija, Lenkija, Danija, Olandija.",
+     "recommendation": "Papildyti areaServed (build2.py), po rollout.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "JSON-LD areaServed turi 'Latvia','Poland'"
+    },
+    {
+     "title": "GBP/YouTube/katalogų duomenys šioje sesijoje neatidaryti",
+     "severity": "info",
+     "description": "Tinklo ribos (paslaugos.lt, wilno.uwb.edu.pl neleidžiami).",
+     "recommendation": "Savininkas per 10 min peržiūri NAP trijuose šaltiniuose pagal matricą geo.md §5.",
+     "effort": "S",
+     "surface": "Off-Site Accounts",
+     "verify_check": "matricoje nebelieka 'nepatikrinta'"
+    },
+    {
+     "title": "Du ploni puslapiai tiksliems intent'ams (Vilniaus rajonas, diktorius)",
+     "severity": "medium",
+     "description": "crawl-summary: <300 žodžių: /diktorius, /zinynas/renginiu-vedejas-vilniaus-rajone, kontaktų puslapiai.",
+     "recommendation": "Po Google Dec 2026 core update rollout pabaigos išplėsti iki 500+ žodžių su DUK.",
+     "effort": "M",
+     "surface": "Codebase/CMS",
+     "verify_check": "crawl-summary thin_pages_under_300w neturi šių URL"
+    },
+    {
+     "title": "RU: nėra 'тамада' varianto",
+     "severity": "low",
+     "description": "RU užklausoje paslaugos.lt/barynya dominuoja; terminas „тамада“ svetainėje nepatikrintas.",
+     "recommendation": "Patikrinti ir, jei nėra, įtraukti į RU H2/DUK po rollout.",
+     "effort": "S",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c 'тамада' site/ru/vedushchij-na-svadbu/index.html > 0"
+    },
+    {
+     "title": "Raktažodžių apimtys neišmatuotos",
+     "severity": "info",
+     "description": "Visi volume = null; prioritetai pagal turinio atitikimą, ne paklausą.",
+     "recommendation": "Su GO: GSC (jau patvirtinus domeną) arba Keyword Planner per VPS (seo-duomenys).",
+     "effort": "S",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GSC Performance rodo užklausas"
+    },
+    {
+     "title": "Vedėjas+vieta klasteris neišnaudotas",
+     "severity": "low",
+     "description": "Faktai: Royal Silva, Vilnius Palace, Villa Bonita, Karklėnų Resort – nėra puslapių.",
+     "recommendation": "Idėja po rollout; viena DUK sekcija pakanka.",
+     "effort": "M",
+     "surface": "Codebase/CMS",
+     "verify_check": "puslapis egzistuoja"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 72,
+   "weight": 5,
+   "what_works": [
+    "Visi 480 <img> (121 HTML failų site/) turi alt atributą (0 trūkstamų), visi turi width ir height (0 be dimensijų) - CLS apsauga.",
+    "360 iš 480 su loading=lazy; 120 hero su fetchpriority=high ir decoding=async (tinkamai - LCP vaizdas nelazy).",
+    "Formatai: 51 .webp + 36 .jpg (jpg - tik og:image, 1200x630). Galerijos webp ~34-38 KB; hero 100-107 KB (didžiausias hero foto/h/p41.webp 277 KB - Info: 1 failas).",
+    "Bendras vaizdų aplankas: 87 failai, 5,4 MB; nuotraukų 1000x1500 hero ir 667-800 px galerija - nėra didžiulių nesuspaustų PNG."
+   ],
+   "findings": [
+    {
+     "title": "Galerijų nuotraukos: 216 turinio vaizdų turi tik 4 unikalius alt (po vieną kalbai)",
+     "severity": "Medium",
+     "description": "Turinio vaizdai (galerija): alt 'Renginių vedėjas Peter Bravvo' (54x), 'Wodzirej Peter Bravvo' (54x), 'Event host Peter Bravvo' (54x), 'Ведущий Peter Bravvo' (54x) = 216 vaizdų, 4 unikalūs alt. Tai yra TURINIO vaizdai (žmogaus nuotraukos), alt formaliai yra, bet neaprašo scenos; nėra trūkstamų alt atributų (0).",
+     "recommendation": "Rašyti unikalų alt pagal nuotrauką ir kontekstą (pvz. 'Peter Bravvo veda vestuves Royal Silva salėje') - tik tikri faktai iš faktai.json. Po Core Update rollout.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Unikalių alt skaičius >> 4; crawl images_missing_alt=0 lieka."
+    },
+    {
+     "title": "Hero portretas (LCP vaizdas) turi alt=\"\"",
+     "severity": "Low",
+     "description": "120 hero vaizdų (foto/h/p19.webp, foto/h/p33.webp ir kt., 1000x1500, fetchpriority=high) turi alt=\"\". Tai žmogaus portretas, svarbiausias puslapio vaizdas; tuščias alt reiškia, kad ekrano skaitytuvai ir Google Images jo nemato. Jei laikoma dekoratyviniu, tai sąmoninga, bet Google naudoja alt vaizdo prasmei.",
+     "recommendation": "Duoti alt: 'Renginių vedėjas Peter Bravvo su mikrofonu' (4 kalbomis).",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "grep -c 'fetchpriority' site/index.html su alt nenuliniu."
+    },
+    {
+     "title": "Dekoratyviniai / UI vaizdai su alt=\"\" - tinkama praktika (ne klaida)",
+     "severity": "Info",
+     "description": "144 YouTube miniatiūros (i.ytimg.com/vi/*/hqdefault.jpg, 480x360, lazy) su alt=\"\" - UI elementai atidaryti per mygtuką su aria-label; tai korektiška. Trūkstamų alt (be atributo) - 0 (crawl images_missing_alt=0, images_control_missing_alt=0).",
+     "recommendation": "Veiksmų nereikia.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Nėra."
+    },
+    {
+     "title": "Nuotraukos be srcset; vienas hero 277 KB",
+     "severity": "Low",
+     "description": "site/foto/h/p41.webp = 277 024 B (didžiausias), kiti hero ~100-107 KB. <img> nenaudoja srcset/sizes (1000x1500 ir mobiliame). Mobiliame LCP vis tiek 0,8-1,1 s, todėl poveikis mažas.",
+     "recommendation": "Perkoduoti p41.webp (kokybė ~75) ir pridėti srcset 500/1000 px.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "du.sh site/foto/h/p41.webp < 120 KB."
+    },
+    {
+     "title": "Trečiųjų šalių miniatiūros (i.ytimg.com) pagrindiniame, desktop +80 KB",
+     "severity": "Low",
+     "description": "Desktop /: 4 miniatiūros 13-34 KB iš i.ytimg.com (iš viso ~80 KB), mobiliame (lazy, žemiau) neįkeliamos pradiniame rodinyje.",
+     "recommendation": "Galima pakeisti vietiniais webp (160x120) arba palikti lazy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Network panel: i.ytimg.com užklausų nėra pirmame ekrane."
+    },
+    {
+     "title": "Nėra favicon / apple-touch-icon",
+     "severity": "Medium",
+     "description": "Žr. technical: /favicon.ico 404.",
+     "recommendation": "Pridėti ikoną.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "favicon 200."
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "WebSearch",
+  "note": "apimtys null – nematuota",
+  "items": []
+ },
+ "ai_readiness": {
+  "summary": "Robotams atvira, llms.txt yra; paieškos indekse nėra",
+  "score": 70,
+  "agentic_fraction": "6/6 tikrinamų (17 iš viso, 4 info, 7 n/a)",
+  "llms_txt": "yra",
+  "crawlers": {
+   "GPTBot": "leidžiama",
+   "ClaudeBot": "leidžiama",
+   "PerplexityBot": "leidžiama",
+   "Google-Extended": "leidžiama"
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-15",
+  "recheck_date": "2027-01-14",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "Rezultatai keičiasi; tai ne reitingas",
+  "queries": []
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "Universitetas (KUL Liublinas) Person.alumniOf – nėra faktai.json",
+   "Znad Wilii kaip klientas – nėra leistinų sąraše",
+   "DJ: komanda ar kolegos"
+  ],
+  "files": [
+   {
+    "name": "04-titles-and-descriptions.csv",
+    "ready_to_paste": false
+   },
+   {
+    "name": "05-copy-and-offsite.md",
+    "ready_to_paste": false
+   }
+  ]
+ },
+ "limitations": [
+  "Core Update rollout gruodį: gyvoje svetainėje tik klaidų taisymai",
+  "Lab matavimai, ne lauko duomenys",
+  "Dalis išorinių puslapių nepasiekiami iš sandbox"
+ ],
+ "recheck": {
+  "target_date": "2027-01-14",
+  "checks": [
+   "6 WebSearch užklausos",
+   "AEO bendri klausimai",
+   "GSC indeksuoti puslapiai"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     "GSC patvirtinimas + sitemap",
+     "Bing/IndexNow",
+     "DJ faktų suvienodinimas"
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     "paslaugos.lt profilis",
+     "universiteto nuoroda",
+     "favicon, tap targets"
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     "title/description CSV po rollout",
+     "VideoObject uploadDate, Article image/datos",
+     "paslaugų→žinyno nuorodos",
+     "plonų puslapių papildymas"
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     "2027-01-14 pakartotinė patikra",
+     "AEO botas kas dieną"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ }
+}

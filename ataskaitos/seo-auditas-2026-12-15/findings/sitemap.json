@@ -1,0 +1,48 @@
+{
+  "category": "Sitemap",
+  "score": 88,
+  "what_works": [
+    "sitemap.xml: 120 <url>, 0 dublių, visi su „/“ gale; 120/120 sutampa su sukurtais HTML (site/): trūkstamų URL 0, perteklinių URL 0. 404.html neįtrauktas (teisingai).",
+    "Crawl (121 URL) = 120 sitemap URL + /peter-bravvo.vcf (failas, ne puslapis); sitemap_urls_count=120, uncrawled_sitemap_urls=[] – pilnas sutapimas.",
+    "Hreflang sitemap'e: kiekvienas URL turi 4 xhtml:link (lt, pl, ru, en), įskaitant save; 480 nuorodų = 120×4; abipusiai ir sutampa su <link rel=alternate> HTML (0 skirtumų).",
+    "robots.txt nurodo Sitemap: https://peterbravvo.lt/sitemap.xml, leidžia Bingbot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot ir kt.; nėra Disallow."
+  ],
+  "findings": [
+    {
+      "title": "Sitemap neturi <lastmod>",
+      "severity": "Medium",
+      "description": "120/120 URL be lastmod (tags: loc 120, link 480; lastmod 0). Google naudoja lastmod, jei jis patikimas; AI paieškos robotai (OAI-SearchBot, PerplexityBot) taip pat. Žinyno 72 straipsniai ir 11 kalbos pradžių – naujiena/atnaujinimas nematomi.",
+      "recommendation": "Rašyti tikrą lastmod iš git (paskutinio turinio pakeitimo data), ne build datą (kitaip 120 URL kiekvieną kartą keisis). build2.py: sitemap() funkcija (eil. 1024).",
+      "effort": "Mažas",
+      "surface": "Codebase/CMS",
+      "verify_check": "grep -c '<lastmod>' site/sitemap.xml = 120 ir datos skiriasi"
+    },
+    {
+      "title": "Sitemap hreflang neturi x-default, nors HTML turi",
+      "severity": "Low",
+      "description": "HTML <link rel=alternate hreflang=\"x-default\"> yra visuose 120 puslapių (src/build2.py:967, nukreipia į LT versiją), bet sitemap'e x-default nėra (120/120 be). Skirtumas nekenkia, bet signalai nesutampa.",
+      "recommendation": "Į sitemap pridėti <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=LT URL>.",
+      "effort": "Mažas",
+      "surface": "Codebase/CMS",
+      "verify_check": "sitemap turi 5 xhtml:link kiekvienam URL"
+    },
+    {
+      "title": "/peter-bravvo.vcf nuoroda 4 puslapiuose, bet ne sitemap",
+      "severity": "Info",
+      "description": "Crawl rado /peter-bravvo.vcf (4 įeinančios) – failas, ne HTML; sitemap'e jo nereikia. Nenurodyta robots.txt – nekliudo.",
+      "recommendation": "Palikti.",
+      "effort": "Mažas",
+      "surface": "Codebase/CMS",
+      "verify_check": "-"
+    },
+    {
+      "title": "Core Update rollout: sitemap ir lastmod keisti atsargiai",
+      "severity": "Info",
+      "description": "Google December 2026 Core Update vyksta/laukiama (CLAUDE.md): lastmod pridėjimas – techninis taisymas, ne turinio keitimas; saugu. Nekeisti URL struktūros.",
+      "recommendation": "Pridėti lastmod tik iš tikrų datų.",
+      "effort": "Mažas",
+      "surface": "Codebase/CMS",
+      "verify_check": "-"
+    }
+  ]
+}
