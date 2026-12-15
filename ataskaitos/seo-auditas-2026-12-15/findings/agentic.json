@@ -1,0 +1,48 @@
+{
+  "category": "Agentų pasirengimas",
+  "score": 82,
+  "what_works": [
+    "Visi 3 P0 pass (SSR, robots, AI grupės)",
+    "llms.txt pass; 404 teisingi (ne catch-all)",
+    "Semantiniai landmark'ai, vienas H1, lang atributai, aria-label video mygtukams",
+    "Statinė svetainė – nėra JS priklausomybės turiniui"
+  ],
+  "findings": [
+    {
+      "title": "Kontaktų forma – tik mailto/JS WhatsApp",
+      "severity": "medium",
+      "description": "`<form action=\"mailto:bravvoband@gmail.com\" method=post enctype=text/plain>`; WebMCP: 1 forma neanotuota; agentai be pašto kliento negali pateikti.",
+      "recommendation": "Palikti; pridėti matomą `tel:` ir `wa.me` nuorodas šalia formos (jei dar nėra visuose puslapiuose) ir `toolname`/`tooldescription` anotaciją – neprivaloma.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "agentic_check → webmcp-form-annotations nebe 'info'; kontaktų puslapyje yra <a href=\"tel:+37060703318\">"
+    },
+    {
+      "title": "Hero nuotrauka su tuščiu alt",
+      "severity": "low",
+      "description": "`<img src=../foto/h/p33.webp alt=\"\">` vestuvių puslapyje (LCP vaizdas).",
+      "recommendation": "Aprašyti alt: 'Renginių vedėjas Peter Bravvo' (kaip gale esančios galerijos).",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "grep -c 'alt=\"\"' site/vestuviu-vedejas/index.html = 0 (išskyrus dekoratyvines)"
+    },
+    {
+      "title": "Nėra Content-Signal ir markdown versijų",
+      "severity": "info",
+      "description": "Abu 'info', joks vartotojų agentas patvirtintai nenaudoja (įrankio pastaba).",
+      "recommendation": "Neprivaloma: `Content-Signal: search=yes, ai-input=yes, ai-train=no` – tik savininko sprendimas dėl mokymo; markdown – ne prioritetas.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "robots.txt turi Content-Signal eilutę (jei pasirinkta)"
+    },
+    {
+      "title": "Lighthouse agentic neišmatuotas",
+      "severity": "info",
+      "description": "Chromium nėra → nepatikrinta.",
+      "recommendation": "Paleisti ten, kur yra Chromium.",
+      "effort": "S",
+      "surface": "Hosting/DNS",
+      "verify_check": "lighthouse_agentic.py grąžina rezultatą"
+    }
+  ]
+}

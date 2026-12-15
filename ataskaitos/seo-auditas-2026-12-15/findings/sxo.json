@@ -1,0 +1,38 @@
+{
+  "category": "Search Experience (SXO)",
+  "score": 50,
+  "what_works": [
+    "Vestuvių puslapis struktūruotas: Ką gausite → atsiliepimai → kainos → procesas → DUK → forma",
+    "Aiškios kainos 'nuo' ir avansas (ko dauguma katalogo vedėjų neturi)",
+    "Keturių kalbų versijos kiekvienam intent'ui"
+  ],
+  "findings": [
+    {
+      "title": "SERP formatas – katalogai; asmeninė svetainė nepasirodo",
+      "severity": "high",
+      "description": "Visose 6 paieškose dominuoja paslaugos.lt kategorijos ir profiliai; asmeninių vedėjų svetainių snippet'uose nėra.",
+      "recommendation": "Sukurti paslaugos.lt (ir kitų katalogų) profilius – tekstai paruošti fixes/05; svetainę laikyti 'galutiniu patikinimu' (linkas iš profilio).",
+      "effort": "M",
+      "surface": "Off-Site Accounts",
+      "verify_check": "paslaugos.lt/…-profilis egzistuoja ir turi nuorodą į peterbravvo.lt"
+    },
+    {
+      "title": "Trūksta 'laisvos datos' ir paketų blokų",
+      "severity": "medium",
+      "description": "Auditas 11-26 #3,#5; vestuvių puslapyje kainų blokas tik 3 punktai (programa/konferansas/avansas).",
+      "recommendation": "Po rollout: 'Vedėjas'/'Vedėjas + DJ (partneris, atskira sąskaita)' paaiškinimas; faktas iš faktai.json: DJ/technika – kolegos, atskira sąskaita; neišgalvoti paketų kainų.",
+      "effort": "M",
+      "surface": "Codebase/CMS",
+      "verify_check": "vestuvių puslapyje yra eilutė apie datas WhatsApp"
+    },
+    {
+      "title": "Palyginamasis intent neatsakytas",
+      "severity": "low",
+      "description": "SERP vartotojas lygina; puslapis neturi 'Kaip išsirinkti vedėją' vidinės nuorodos į gidą (nepatikrinta).",
+      "recommendation": "Vidinė nuoroda iš vestuvių puslapio į /zinynas/kiek-kainuoja… ir dvikalbių vestuvių gidą.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "vestuvių puslapis linkuoja į abu gidus"
+    }
+  ]
+}

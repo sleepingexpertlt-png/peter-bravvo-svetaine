@@ -1,0 +1,47 @@
+{
+  "category": "Raktažodžiai ir turinio klasteriai",
+  "score": 55,
+  "what_works": [
+    "Visi 7 paslaugų tipai × 4 kalbos + 15 gidų × 4 kalbos",
+    "121/121 puslapių 200, 0 dublikatų title/description/H1, 0 sugedusių nuorodų, 0 našlaičių",
+    "Kainų ir dvikalbių vestuvių atsakymai atitinka realius PAA"
+  ],
+  "findings": [
+    {
+      "title": "Du ploni puslapiai tiksliems intent'ams (Vilniaus rajonas, diktorius)",
+      "severity": "medium",
+      "description": "crawl-summary: <300 žodžių: /diktorius, /zinynas/renginiu-vedejas-vilniaus-rajone, kontaktų puslapiai.",
+      "recommendation": "Po Google Dec 2026 core update rollout pabaigos išplėsti iki 500+ žodžių su DUK.",
+      "effort": "M",
+      "surface": "Codebase/CMS",
+      "verify_check": "crawl-summary thin_pages_under_300w neturi šių URL"
+    },
+    {
+      "title": "RU: nėra 'тамада' varianto",
+      "severity": "low",
+      "description": "RU užklausoje paslaugos.lt/barynya dominuoja; terminas „тамада“ svetainėje nepatikrintas.",
+      "recommendation": "Patikrinti ir, jei nėra, įtraukti į RU H2/DUK po rollout.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "grep -c 'тамада' site/ru/vedushchij-na-svadbu/index.html > 0"
+    },
+    {
+      "title": "Raktažodžių apimtys neišmatuotos",
+      "severity": "info",
+      "description": "Visi volume = null; prioritetai pagal turinio atitikimą, ne paklausą.",
+      "recommendation": "Su GO: GSC (jau patvirtinus domeną) arba Keyword Planner per VPS (seo-duomenys).",
+      "effort": "S",
+      "surface": "Off-Site Accounts",
+      "verify_check": "GSC Performance rodo užklausas"
+    },
+    {
+      "title": "Vedėjas+vieta klasteris neišnaudotas",
+      "severity": "low",
+      "description": "Faktai: Royal Silva, Vilnius Palace, Villa Bonita, Karklėnų Resort – nėra puslapių.",
+      "recommendation": "Idėja po rollout; viena DUK sekcija pakanka.",
+      "effort": "M",
+      "surface": "Codebase/CMS",
+      "verify_check": "puslapis egzistuoja"
+    }
+  ]
+}

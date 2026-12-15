@@ -1,0 +1,213 @@
+{
+ "mobile:home": {
+  "ttfb": 442,
+  "fcp": 692,
+  "lcp": 1052,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0,
+  "load": 998,
+  "requests": 3,
+  "totalBytesEncoded": 119855,
+  "docBytes": 17952,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com"
+  ],
+  "byType": {
+   "link": 1127,
+   "img": 100776
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1127"
+  ]
+ },
+ "mobile:vestuviu": {
+  "ttfb": 472,
+  "fcp": 608,
+  "lcp": 804,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p33.webp",
+  "cls": 0,
+  "load": 891,
+  "requests": 9,
+  "totalBytesEncoded": 342861,
+  "docBytes": 18448,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com"
+  ],
+  "byType": {
+   "link": 1127,
+   "img": 323286
+  },
+  "top": [
+   "/foto/h/p33.webp 106974",
+   "/foto/g/p32.webp 38282",
+   "/foto/g/p29.webp 37372",
+   "/foto/g/p23.webp 37044",
+   "/foto/g/p26.webp 35326",
+   "/foto/g/p16.webp 34506"
+  ]
+ },
+ "mobile:pl": {
+  "ttfb": 858,
+  "fcp": 1132,
+  "lcp": 1132,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0,
+  "load": 1115,
+  "requests": 3,
+  "totalBytesEncoded": 119950,
+  "docBytes": 18047,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com"
+  ],
+  "byType": {
+   "link": 1127,
+   "img": 100776
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1127"
+  ]
+ },
+ "mobile:guide": {
+  "ttfb": 862,
+  "fcp": 1004,
+  "lcp": 1004,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0,
+  "load": 993,
+  "requests": 3,
+  "totalBytesEncoded": 118550,
+  "docBytes": 16647,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com"
+  ],
+  "byType": {
+   "link": 1127,
+   "img": 100776
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1127"
+  ]
+ },
+ "desktop:home": {
+  "ttfb": 863,
+  "fcp": 1300,
+  "lcp": 1956,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0.0115,
+  "load": 1886,
+  "requests": 7,
+  "totalBytesEncoded": 199199,
+  "docBytes": 17952,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com",
+   "i.ytimg.com"
+  ],
+  "byType": {
+   "link": 1082,
+   "img": 180165
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://i.ytimg.com/vi/iLe4TVgeHQs/hqdefault.jpg 33766",
+   "https://i.ytimg.com/vi/DvuKhaxvnPE/hqdefault.jpg 19250",
+   "https://i.ytimg.com/vi/Z_1gFwtpLDY/hqdefault.jpg 13978",
+   "https://i.ytimg.com/vi/mDnUXkfjIyk/hqdefault.jpg 12395",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1082"
+  ]
+ },
+ "desktop:vestuviu": {
+  "ttfb": 246,
+  "fcp": 424,
+  "lcp": 588,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p33.webp",
+  "cls": 0,
+  "load": 484,
+  "requests": 10,
+  "totalBytesEncoded": 362066,
+  "docBytes": 18448,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com",
+   "i.ytimg.com"
+  ],
+  "byType": {
+   "link": 1082,
+   "img": 342536
+  },
+  "top": [
+   "/foto/h/p33.webp 106974",
+   "/foto/g/p32.webp 38282",
+   "/foto/g/p29.webp 37372",
+   "/foto/g/p23.webp 37044",
+   "/foto/g/p26.webp 35326",
+   "/foto/g/p16.webp 34506"
+  ]
+ },
+ "desktop:pl": {
+  "ttfb": 366,
+  "fcp": 576,
+  "lcp": 576,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0,
+  "load": 559,
+  "requests": 7,
+  "totalBytesEncoded": 199294,
+  "docBytes": 18047,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com",
+   "i.ytimg.com"
+  ],
+  "byType": {
+   "link": 1082,
+   "img": 180165
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://i.ytimg.com/vi/iLe4TVgeHQs/hqdefault.jpg 33766",
+   "https://i.ytimg.com/vi/DvuKhaxvnPE/hqdefault.jpg 19250",
+   "https://i.ytimg.com/vi/Z_1gFwtpLDY/hqdefault.jpg 13978",
+   "https://i.ytimg.com/vi/mDnUXkfjIyk/hqdefault.jpg 12395",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1082"
+  ]
+ },
+ "desktop:guide": {
+  "ttfb": 363,
+  "fcp": 532,
+  "lcp": 532,
+  "lcpEl": "IMG. https://peterbravvo.lt/foto/h/p19.webp",
+  "cls": 0.0071,
+  "load": 527,
+  "requests": 3,
+  "totalBytesEncoded": 118505,
+  "docBytes": 16647,
+  "fontBytes": 0,
+  "fontReqs": 1,
+  "third": [
+   "fonts.googleapis.com"
+  ],
+  "byType": {
+   "link": 1082,
+   "img": 100776
+  },
+  "top": [
+   "/foto/h/p19.webp 100776",
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Manrope:wght@400;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap 1082"
+  ]
+ }
+}

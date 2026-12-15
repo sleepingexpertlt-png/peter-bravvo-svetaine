@@ -1,0 +1,127 @@
+{
+  "url": "https://peterbravvo.lt",
+  "host": "peterbravvo.lt",
+  "tls": {
+    "skipped": "proxy configured"
+  },
+  "headers": {
+    "url": "https://peterbravvo.lt/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=15552000",
+      "max_age": 15552000,
+      "include_subdomains": false,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "max-age is below 31536000 seconds (one year).",
+        "includeSubDomains is missing.",
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": [
+        "max-age is below one year.",
+        "includeSubDomains is not set."
+      ]
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "No script-src or default-src, so script uses without a specific override are unrestricted.",
+        "No object-src restriction.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": "SAMEORIGIN",
+      "frame_ancestors": false,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "value": "strict-origin-when-cross-origin",
+      "ok": true
+    },
+    "permissions_policy": {
+      "present": true,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://peterbravvo.lt/",
+      "redirects_to_https": false,
+      "one_hop": false,
+      "first_hop_status": null,
+      "first_hop_target": null,
+      "first_hop_same_host": null,
+      "permanent": null,
+      "hops": 0,
+      "final_url": null,
+      "error": "ProxyError: HTTPSConnectionPool(host='peterbravvo.lt', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', NameResolutionError(\"HTTPSConnection(host='127.0.0.1', port=35841): Failed to resolve '127.0.0.1' ([Errno -4] url_safety: refused to resolve '127.0.0"
+    },
+    "www": {
+      "host": "peterbravvo.lt",
+      "sibling_host": "www.peterbravvo.lt",
+      "host_final_url": "https://peterbravvo.lt/",
+      "sibling_final_url": null,
+      "sibling_resolves": false,
+      "sibling_tls_error": null,
+      "same_final_url": null,
+      "error": "url_safety: DNS resolution failed for www.peterbravvo.lt: [Errno -2] Name or service not known"
+    }
+  },
+  "findings": [
+    {
+      "id": "hsts-weak",
+      "severity": "Low",
+      "message": "The Strict-Transport-Security header is weak.",
+      "evidence": {
+        "value": "max-age=15552000",
+        "issues": [
+          "max-age is below one year.",
+          "includeSubDomains is not set."
+        ]
+      }
+    },
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "No script-src or default-src, so script uses without a specific override are unrestricted.",
+          "No object-src restriction.",
+          "No base-uri restriction."
+        ]
+      }
+    },
+    {
+      "id": "www-sibling-unreachable",
+      "severity": "Info",
+      "message": "The www or non-www counterpart of the host did not answer.",
+      "evidence": {
+        "sibling_host": "www.peterbravvo.lt",
+        "error": "url_safety: DNS resolution failed for www.peterbravvo.lt: [Errno -2] Name or service not known"
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 2,
+    "Info": 1,
+    "total": 3
+  }
+}

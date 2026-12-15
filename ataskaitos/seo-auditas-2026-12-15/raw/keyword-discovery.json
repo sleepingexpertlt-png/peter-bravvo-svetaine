@@ -1,0 +1,2020 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC or DataForSEO for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 111,
+      "doc_frequency": 61,
+      "relevance_score": 4062.5,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide",
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/voice-over",
+        "https://peterbravvo.lt/en/wedding-host",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/peter-bravvo.vcf",
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/konferansjer-koncerty-festyny",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/pl/poradnik",
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-rejon-wilenski",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj",
+        "https://peterbravvo.lt/pl/prowadzacy-chrzciny-komunie",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe",
+        "https://peterbravvo.lt/pl/prowadzacy-jubileusze-urodziny",
+        "https://peterbravvo.lt/pl/prowadzacy-prezentacje-konferencje",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale",
+        "https://peterbravvo.lt/pl/wodzirej-wesele",
+        "https://peterbravvo.lt/pristatymu-konferenciju-vedejas",
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/diktor",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/obo-mne",
+        "https://peterbravvo.lt/ru/sovety",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-vilnyusskij-rajon",
+        "https://peterbravvo.lt/ru/vedushchij-koncertov",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-prezentacij-konferencij",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas",
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/renginiu-vedejas-vilniaus-rajone",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "keyword": "host peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 11,
+      "relevance_score": 144.47,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "keyword": "ved\u0117jas peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 9,
+      "relevance_score": 142.03,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "keyword": "host peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 11,
+      "relevance_score": 125.62,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "keyword": "ved\u0117jas peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 9,
+      "relevance_score": 123.5,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "keyword": "wedding host",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 17,
+      "doc_frequency": 6,
+      "relevance_score": 97.5,
+      "cluster": "host",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/bilingual-wedding-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host",
+        "https://peterbravvo.lt/en/guide/wedding-host-vs-dj",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "keyword": "event host",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 8,
+      "relevance_score": 93.0,
+      "cluster": "host",
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/guide/fun-facts-about-weddings-and-events",
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host",
+        "https://peterbravvo.lt/en/guide/how-to-write-an-event-script"
+      ]
+    },
+    {
+      "keyword": "tvp wilno",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "wilno",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe",
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/obo-mne",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov"
+      ]
+    },
+    {
+      "keyword": "na wesele",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 11,
+      "doc_frequency": 4,
+      "relevance_score": 54.0,
+      "cluster": "na",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/jak-wybrac-wodzireja-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-czy-dj-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "rengini\u0173 ved\u0117jas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 5,
+      "relevance_score": 47.25,
+      "cluster": "ved\u0117jas",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/zinynas/renginiu-vedejas-vilniaus-rajone"
+      ]
+    },
+    {
+      "keyword": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u043d\u0430",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 5,
+      "relevance_score": 45.0,
+      "cluster": "\u043d\u0430",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj"
+      ]
+    },
+    {
+      "keyword": "zabawy na",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 4,
+      "relevance_score": 42.0,
+      "cluster": "na",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/program-przyjecia-chrzciny-zabawy",
+        "https://peterbravvo.lt/pl/poradnik/studniowka-bal-maturalny-program-zabawy",
+        "https://peterbravvo.lt/pl/poradnik/zabawy-na-impreze-firmowa-program",
+        "https://peterbravvo.lt/pl/poradnik/zabawy-na-jubileusz-scenariusz-urodzin"
+      ]
+    },
+    {
+      "keyword": "\u043d\u0430 \u0441\u0432\u0430\u0434\u044c\u0431\u0443",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 4,
+      "relevance_score": 42.0,
+      "cluster": "\u043d\u0430",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-vybrat-vedushchego-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchiy-ili-dj-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ]
+    },
+    {
+      "keyword": "party programme",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 3,
+      "relevance_score": 36.75,
+      "cluster": "programme",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/christening-party-programme-games",
+        "https://peterbravvo.lt/en/guide/company-party-games-christmas-programme",
+        "https://peterbravvo.lt/en/guide/new-years-eve-party-programme-games"
+      ]
+    },
+    {
+      "keyword": "digi media",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 8,
+      "doc_frequency": 8,
+      "relevance_score": 36.0,
+      "cluster": "media",
+      "urls": [
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/voice-over",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/ru/diktor",
+        "https://peterbravvo.lt/ru/obo-mne"
+      ]
+    },
+    {
+      "keyword": "wodzirej peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 31.05,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 31.05,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ]
+    },
+    {
+      "keyword": "vestuvi\u0173 ved\u0117jas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 3,
+      "relevance_score": 27.12,
+      "cluster": "ved\u0117jas",
+      "urls": [
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "keyword": "wodzirej peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 27.0,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 5,
+      "relevance_score": 27.0,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ]
+    },
+    {
+      "keyword": "100 \u0434\u043d\u0435\u0439",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 2,
+      "relevance_score": 23.25,
+      "cluster": "\u0434\u043d\u0435\u0439",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/100-dney-vypusknoy-programma-konkursy",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj"
+      ]
+    },
+    {
+      "keyword": "wodzirej na wesele",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 22.42,
+      "cluster": "na",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "\u017eaidimai ir",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 21.88,
+      "cluster": "ir",
+      "urls": [
+        "https://peterbravvo.lt/zinynas/imones-vakarelio-zaidimai-programa",
+        "https://peterbravvo.lt/zinynas/jubiliejaus-zaidimai-scenarijus-idejos",
+        "https://peterbravvo.lt/zinynas/simtadienio-isleistuviu-programa-idejos"
+      ]
+    },
+    {
+      "keyword": "wodzirej na",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 19.5,
+      "cluster": "na",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "party host",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 19.25,
+      "cluster": "host",
+      "urls": [
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ]
+    },
+    {
+      "keyword": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u043d\u0430 \u0441\u0432\u0430\u0434\u044c\u0431\u0443",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 18.97,
+      "cluster": "\u043d\u0430",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ]
+    },
+    {
+      "keyword": "ru peter bravvo",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 18.11,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/ru/diktor"
+      ]
+    },
+    {
+      "keyword": "hour by hour",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 18.11,
+      "cluster": "hour",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/new-years-eve-party-programme-games",
+        "https://peterbravvo.lt/en/guide/wedding-day-timeline-hour-by-hour"
+      ]
+    },
+    {
+      "keyword": "jak napisa\u0107",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 17.5,
+      "cluster": "jak",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/jak-napisac-scenariusz-imprezy",
+        "https://peterbravvo.lt/pl/poradnik/lektor-do-reklamy-cena-tekst-nagranie",
+        "https://peterbravvo.lt/pl/poradnik/zyczenia-i-przemowienia-na-weselu-przyklady"
+      ]
+    },
+    {
+      "keyword": "kaip para\u0161yti",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 17.5,
+      "cluster": "kaip",
+      "urls": [
+        "https://peterbravvo.lt/zinynas/kaip-parasyti-renginio-scenariju",
+        "https://peterbravvo.lt/zinynas/reklamos-igarsinimas-kaina-tekstas-studija",
+        "https://peterbravvo.lt/zinynas/sveikinimai-ir-kalbos-vestuvese-pavyzdziai"
+      ]
+    },
+    {
+      "keyword": "\u043a\u0430\u043a \u043d\u0430\u043f\u0438\u0441\u0430\u0442\u044c",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 3,
+      "relevance_score": 17.5,
+      "cluster": "\u043a\u0430\u043a",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-napisat-stsenariy-meropriyatiya",
+        "https://peterbravvo.lt/ru/sovety/ozvuchka-reklamy-cena-tekst-studiya",
+        "https://peterbravvo.lt/ru/sovety/pozdravleniya-i-rechi-na-svadbe-primery"
+      ]
+    },
+    {
+      "keyword": "event host peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 17.25,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/contact"
+      ]
+    },
+    {
+      "keyword": "rengini\u0173 ved\u0117jas peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 17.25,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/kontaktai"
+      ]
+    },
+    {
+      "keyword": "ir kaip",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "ir",
+      "urls": [
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/reklamos-igarsinimas-kaina-tekstas-studija",
+        "https://peterbravvo.lt/zinynas/sveikinimai-ir-kalbos-vestuvese-pavyzdziai",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj",
+        "https://peterbravvo.lt/zinynas/vestuviu-programos-eiga-valandomis"
+      ]
+    },
+    {
+      "keyword": "po polsku",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 16.88,
+      "cluster": "po",
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/poradnik/wesele-dwujezyczne-wodzirej",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-rejon-wilenski",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ]
+    },
+    {
+      "keyword": "\u0161ven\u010di\u0173 ved\u0117jas",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 16.5,
+      "cluster": "ved\u0117jas",
+      "urls": [
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/krikstynu-vedejas"
+      ]
+    },
+    {
+      "keyword": "na svadbu",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 16.0,
+      "cluster": "na",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-vybrat-vedushchego-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchiy-ili-dj-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ]
+    },
+    {
+      "keyword": "\u0441\u043e\u0432\u0435\u0442\u044b \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "\u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-napisat-stsenariy-meropriyatiya",
+        "https://peterbravvo.lt/ru/sovety/pozdravleniya-i-rechi-na-svadbe-primery",
+        "https://peterbravvo.lt/ru/sovety/programma-svadby-po-chasam"
+      ]
+    },
+    {
+      "keyword": "ru peter",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 3,
+      "relevance_score": 15.75,
+      "cluster": "peter",
+      "urls": [
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/ru/diktor"
+      ]
+    },
+    {
+      "keyword": "100 days",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "days",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/100-days-party-prom-programme-ideas",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ]
+    },
+    {
+      "keyword": "harmonogram wesela",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "wesela",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik",
+        "https://peterbravvo.lt/pl/poradnik/harmonogram-wesela-godzina-po-godzinie"
+      ]
+    },
+    {
+      "keyword": "party games",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "party",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/christening-party-programme-games",
+        "https://peterbravvo.lt/en/guide/company-party-games-christmas-programme"
+      ]
+    },
+    {
+      "keyword": "bal maturalny",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "maturalny",
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/studniowka-bal-maturalny-program-zabawy",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale"
+      ]
+    },
+    {
+      "keyword": "imprezy firmowe",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.75,
+      "cluster": "imprezy",
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe"
+      ]
+    },
+    {
+      "keyword": "\u043d\u0430 \u044e\u0431\u0438\u043b\u0435\u0439",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 15.0,
+      "cluster": "\u043d\u0430",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/konkursy-na-yubilej-scenarij-idei",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej"
+      ]
+    },
+    {
+      "keyword": "new year eve",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 14.66,
+      "cluster": "year",
+      "urls": [
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/guide/new-years-eve-party-programme-games"
+      ]
+    },
+    {
+      "keyword": "host in vilnius",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 3,
+      "doc_frequency": 2,
+      "relevance_score": 14.66,
+      "cluster": "host",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "keyword": "graduation party",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 2,
+      "relevance_score": 14.25,
+      "cluster": "party",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/100-days-party-prom-programme-ideas",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ]
+    },
+    {
+      "keyword": "\u043a\u043e\u043d\u0444\u0435\u0440\u0430\u043d\u0441 200 \u0447\u0430\u0441",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 4,
+      "relevance_score": 13.8,
+      "cluster": "\u0447\u0430\u0441",
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-koncertov",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov",
+        "https://peterbravvo.lt/ru/vedushchij-prezentacij-konferencij"
+      ]
+    },
+    {
+      "keyword": "choose wedding host",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 4,
+      "doc_frequency": 1,
+      "relevance_score": 12.94,
+      "cluster": "host",
+      "urls": [
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does peter bravvo work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide",
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/voice-over",
+        "https://peterbravvo.lt/en/wedding-host",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/peter-bravvo.vcf",
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/konferansjer-koncerty-festyny",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/pl/poradnik",
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-rejon-wilenski",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj",
+        "https://peterbravvo.lt/pl/prowadzacy-chrzciny-komunie",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe",
+        "https://peterbravvo.lt/pl/prowadzacy-jubileusze-urodziny",
+        "https://peterbravvo.lt/pl/prowadzacy-prezentacje-konferencje",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale",
+        "https://peterbravvo.lt/pl/wodzirej-wesele",
+        "https://peterbravvo.lt/pristatymu-konferenciju-vedejas",
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/diktor",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/obo-mne",
+        "https://peterbravvo.lt/ru/sovety",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-vilnyusskij-rajon",
+        "https://peterbravvo.lt/ru/vedushchij-koncertov",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-prezentacij-konferencij",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas",
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/renginiu-vedejas-vilniaus-rajone",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "What is peter bravvo?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide",
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/voice-over",
+        "https://peterbravvo.lt/en/wedding-host",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/peter-bravvo.vcf",
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/konferansjer-koncerty-festyny",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/pl/poradnik",
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-rejon-wilenski",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj",
+        "https://peterbravvo.lt/pl/prowadzacy-chrzciny-komunie",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe",
+        "https://peterbravvo.lt/pl/prowadzacy-jubileusze-urodziny",
+        "https://peterbravvo.lt/pl/prowadzacy-prezentacje-konferencje",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale",
+        "https://peterbravvo.lt/pl/wodzirej-wesele",
+        "https://peterbravvo.lt/pristatymu-konferenciju-vedejas",
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/diktor",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/obo-mne",
+        "https://peterbravvo.lt/ru/sovety",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-vilnyusskij-rajon",
+        "https://peterbravvo.lt/ru/vedushchij-koncertov",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-prezentacij-konferencij",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas",
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/renginiu-vedejas-vilniaus-rajone",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "How does host peter bravvo work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "question": "How does host peter work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "question": "What is host peter bravvo?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "question": "What is host peter?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ]
+    },
+    {
+      "question": "How does ved\u0117jas peter bravvo work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "What is ved\u0117jas peter bravvo?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "What is ved\u0117jas peter?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "Host vs DJ: do you need both at your wedding?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/wedding-host-vs-dj"
+      ]
+    },
+    {
+      "question": "Host with a DJ \u2013 together or separately?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj"
+      ]
+    },
+    {
+      "question": "How much does a wedding host cost in Lithuania \u2013 prices and what is included?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost"
+      ]
+    },
+    {
+      "question": "How much does a wedding host cost?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost"
+      ]
+    },
+    {
+      "question": "How to Choose a Wedding Host: Questions and Red Flags?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host"
+      ]
+    },
+    {
+      "question": "How to choose a wedding host?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host"
+      ]
+    },
+    {
+      "question": "How to write an event script and host it?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-to-write-an-event-script"
+      ]
+    },
+    {
+      "question": "How to Write an Event Script: Tips from an Event Host?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/en/guide/how-to-write-an-event-script"
+      ]
+    },
+    {
+      "question": "Ved\u0117jas su DJ \u2013 kartu ar atskirai?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ]
+    },
+    {
+      "question": "Wodzirej z DJ-em \u2013 razem czy osobno?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-z-dj"
+      ]
+    },
+    {
+      "question": "\u0412\u0435\u0434\u0443\u0449\u0438\u0439 \u0441 DJ \u2013 \u0432\u043c\u0435\u0441\u0442\u0435 \u0438\u043b\u0438 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://peterbravvo.lt/ru/sovety/vedushchij-s-dj"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "peter bravvo",
+      "page_count": 48,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/voice-over",
+        "https://peterbravvo.lt/en/wedding-host",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/konferansjer-koncerty-festyny",
+        "https://peterbravvo.lt/pl/kontakt",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/pl/o-mnie",
+        "https://peterbravvo.lt/pl/poradnik",
+        "https://peterbravvo.lt/pl/prowadzacy-chrzciny-komunie",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe",
+        "https://peterbravvo.lt/pl/prowadzacy-jubileusze-urodziny",
+        "https://peterbravvo.lt/pl/prowadzacy-prezentacje-konferencje",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale",
+        "https://peterbravvo.lt/pl/wodzirej-wesele",
+        "https://peterbravvo.lt/pristatymu-konferenciju-vedejas",
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/diktor",
+        "https://peterbravvo.lt/ru/kontakty",
+        "https://peterbravvo.lt/ru/obo-mne",
+        "https://peterbravvo.lt/ru/sovety",
+        "https://peterbravvo.lt/ru/vedushchij-koncertov",
+        "https://peterbravvo.lt/ru/vedushchij-korporativov",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-prezentacij-konferencij",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj",
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "host peter",
+      "page_count": 9,
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "host peter bravvo",
+      "page_count": 9,
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/concert-festival-host",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/product-presentation-conference-host",
+        "https://peterbravvo.lt/en/prom-graduation-host",
+        "https://peterbravvo.lt/en/wedding-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ved\u0117jas peter",
+      "page_count": 8,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ved\u0117jas peter bravvo",
+      "page_count": 8,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/isleistuviu-vedejas",
+        "https://peterbravvo.lt/jubiliejaus-vedejas",
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/vestuviu-vedejas"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "event host",
+      "page_count": 6,
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/en/contact",
+        "https://peterbravvo.lt/en/corporate-event-host",
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/guide/how-to-write-an-event-script"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "rengini\u0173 ved\u0117jas",
+      "page_count": 5,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/apie",
+        "https://peterbravvo.lt/imoniu-renginiu-vedejas",
+        "https://peterbravvo.lt/kontaktai",
+        "https://peterbravvo.lt/zinynas/renginiu-vedejas-vilniaus-rajone"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wedding host",
+      "page_count": 5,
+      "urls": [
+        "https://peterbravvo.lt/en/guide/how-much-does-a-wedding-host-cost",
+        "https://peterbravvo.lt/en/guide/how-to-choose-a-wedding-host",
+        "https://peterbravvo.lt/en/guide/wedding-host-vs-dj",
+        "https://peterbravvo.lt/en/guide/wedding-host-with-dj",
+        "https://peterbravvo.lt/en/wedding-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u043d\u0430",
+      "page_count": 5,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-krestiny",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "na wesele",
+      "page_count": 4,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/jak-wybrac-wodzireja-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-czy-dj-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u043d\u0430 \u0441\u0432\u0430\u0434\u044c\u0431\u0443",
+      "page_count": 4,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-vybrat-vedushchego-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/sovety/vedushchiy-ili-dj-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "party host",
+      "page_count": 3,
+      "urls": [
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "party programme",
+      "page_count": 3,
+      "urls": [
+        "https://peterbravvo.lt/en/guide/christening-party-programme-games",
+        "https://peterbravvo.lt/en/guide/company-party-games-christmas-programme",
+        "https://peterbravvo.lt/en/guide/new-years-eve-party-programme-games"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ru peter",
+      "page_count": 3,
+      "urls": [
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/ru/diktor"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ru peter bravvo",
+      "page_count": 3,
+      "urls": [
+        "https://peterbravvo.lt/diktorius",
+        "https://peterbravvo.lt/pl/lektor",
+        "https://peterbravvo.lt/ru/diktor"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "vestuvi\u0173 ved\u0117jas",
+      "page_count": 3,
+      "urls": [
+        "https://peterbravvo.lt/vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/kiek-kainuoja-vestuviu-vedejas",
+        "https://peterbravvo.lt/zinynas/vedejas-su-dj"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "100 \u0434\u043d\u0435\u0439",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/100-dney-vypusknoy-programma-konkursy",
+        "https://peterbravvo.lt/ru/vedushchij-vypusknoj"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "bal maturalny",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/studniowka-bal-maturalny-program-zabawy",
+        "https://peterbravvo.lt/pl/prowadzacy-studniowki-bale"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "bravvo piotr",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/pl/o-mnie"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "bravvo piotr andrzejewski",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/pl/o-mnie"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "christening and first",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/guide/christening-party-programme-games"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "event host peter",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en",
+        "https://peterbravvo.lt/en/contact"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "every guest",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/guide/bilingual-wedding-host",
+        "https://peterbravvo.lt/en/guide/milestone-birthday-games-party-script"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "first communion",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/christening-communion-host",
+        "https://peterbravvo.lt/en/guide/christening-party-programme-games"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "graduation party",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/guide/100-days-party-prom-programme-ideas",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "host in vilnius",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/guide/event-host-vilnius-district",
+        "https://peterbravvo.lt/en/wedding-host"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "imprezy firmowe",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/prowadzacy-imprezy-firmowe"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ir patarimai",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/zinynas/sveikinimai-ir-kalbos-vestuvese-pavyzdziai",
+        "https://peterbravvo.lt/zinynas/vestuviu-programos-eiga-valandomis"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ir pirmosios",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/zinynas/krikstynu-sventes-programa-zaidimai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ir pirmosios komunijos",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/zinynas/krikstynu-sventes-programa-zaidimai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ir \u0161eimos",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/krikstynu-vedejas"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "krik\u0161tyn\u0173 ir",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/zinynas/krikstynu-sventes-programa-zaidimai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "krik\u0161tyn\u0173 ir pirmosios",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/zinynas/krikstynu-sventes-programa-zaidimai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "na weselu",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/wodzirej-czy-dj-na-wesele",
+        "https://peterbravvo.lt/pl/poradnik/zyczenia-i-przemowienia-na-weselu-przyklady"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "party host peter",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/birthday-anniversary-host",
+        "https://peterbravvo.lt/en/prom-graduation-host"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "peter bravvo piotr",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/pl/o-mnie"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "piotr andrzejewski",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/en/about",
+        "https://peterbravvo.lt/pl/o-mnie"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "pirmosios komunijos",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/krikstynu-vedejas",
+        "https://peterbravvo.lt/zinynas/krikstynu-sventes-programa-zaidimai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "rengini\u0173 ved\u0117jas peter",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/",
+        "https://peterbravvo.lt/kontaktai"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wodzirej na",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wodzirej na wesele",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/ile-kosztuje-wodzirej-na-wesele",
+        "https://peterbravvo.lt/pl/wodzirej-wesele"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "wodzirej peter",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/kontakt"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "wodzirej peter bravvo",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl",
+        "https://peterbravvo.lt/pl/kontakt"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "zabawy na",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/pl/poradnik/zabawy-na-impreze-firmowa-program",
+        "https://peterbravvo.lt/pl/poradnik/zabawy-na-jubileusz-scenariusz-urodzin"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0161ven\u010di\u0173 ved\u0117jas",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/koncertu-svenciu-vedejas",
+        "https://peterbravvo.lt/krikstynu-vedejas"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u017eaidimai ir",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/zinynas/imones-vakarelio-zaidimai-programa",
+        "https://peterbravvo.lt/zinynas/jubiliejaus-zaidimai-scenarijus-idejos"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 peter",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/kontakty"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 peter bravvo",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/kontakty"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u043c\u0435\u0440\u043e\u043f\u0440\u0438\u044f\u0442\u0438\u0439",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru",
+        "https://peterbravvo.lt/ru/sovety/vedushchij-vilnyusskij-rajon"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0435\u0434\u0443\u0449\u0438\u0439 \u043d\u0430 \u0441\u0432\u0430\u0434\u044c\u0431\u0443",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/skolko-stoit-vedushchij-na-svadbu",
+        "https://peterbravvo.lt/ru/vedushchij-na-svadbu"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u043d\u0430 \u044e\u0431\u0438\u043b\u0435\u0439",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/konkursy-na-yubilej-scenarij-idei",
+        "https://peterbravvo.lt/ru/vedushchij-na-yubilej"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0441\u043e\u0432\u0435\u0442\u044b \u0432\u0435\u0434\u0443\u0449\u0435\u0433\u043e",
+      "page_count": 2,
+      "urls": [
+        "https://peterbravvo.lt/ru/sovety/kak-napisat-stsenariy-meropriyatiya",
+        "https://peterbravvo.lt/ru/sovety/programma-svadby-po-chasam"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

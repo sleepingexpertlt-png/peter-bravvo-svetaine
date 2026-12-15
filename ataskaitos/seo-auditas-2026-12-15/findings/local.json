@@ -1,0 +1,57 @@
+{
+  "category": "Vietinis SEO (GBP, NAP, citacijos)",
+  "score": 60,
+  "what_works": [
+    "Service-area modelis teisingas: svetainėje ir schemoje nėra viešo adreso",
+    "Telefonas/vardas vienodi svetainėje, JSON-LD, llms.txt",
+    "GBP 5.0 (39 atsiliepimai, pagal užduotį/faktai.json)",
+    "Citatos su vardu, tipu, metais, nuoroda į Google"
+  ],
+  "findings": [
+    {
+      "title": "GBP svetainės laukas – senas duomuo: Instagram vietoj peterbravvo.lt",
+      "severity": "high",
+      "description": "AUDITAS.md 2026-11-26. Dabartinė būsena nepatikrinta (GBP neatidarytas).",
+      "recommendation": "Savininkas: GBP → Info → Svetainė = https://peterbravvo.lt (UTM nereikia).",
+      "effort": "S",
+      "surface": "Off-Site Accounts",
+      "verify_check": "GBP puslapyje 'Svetainė' rodo peterbravvo.lt"
+    },
+    {
+      "title": "Katalogų citacijų minimum: paslaugos.lt nėra, vestuvesplius nuoroda sena",
+      "severity": "high",
+      "description": "paslaugos.lt – pagrindinis LT kanalas visose paieškose, profilio nėra.",
+      "recommendation": "Registracija paslaugos.lt (savininkas, tekstai fixes/05); vestuvesplius.lt skelbimo nuoroda → peterbravvo.lt.",
+      "effort": "M",
+      "surface": "Off-Site Accounts",
+      "verify_check": "paslaugos.lt profilis ir vestuvesplius nuoroda gyvi"
+    },
+    {
+      "title": "UwB paminėjime 'Peter Bravo' be nuorodos",
+      "severity": "medium",
+      "description": "BACKLINKAI.md #1 (DR 73).",
+      "recommendation": "Laiškas redaktoriui (tik savininkui leidus) dėl pataisos ir nuorodos – juodraštis fixes/05.",
+      "effort": "S",
+      "surface": "Off-Site Accounts",
+      "verify_check": "UwB puslapyje 'Bravvo' ir <a href=peterbravvo.lt>"
+    },
+    {
+      "title": "Vietinė schema be užsienio areaServed",
+      "severity": "low",
+      "description": "JSON-LD areaServed: Vilnius, Lithuania; faktai.json: Latvija, Lenkija, Danija, Olandija.",
+      "recommendation": "Papildyti areaServed (build2.py), po rollout.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "JSON-LD areaServed turi 'Latvia','Poland'"
+    },
+    {
+      "title": "GBP/YouTube/katalogų duomenys šioje sesijoje neatidaryti",
+      "severity": "info",
+      "description": "Tinklo ribos (paslaugos.lt, wilno.uwb.edu.pl neleidžiami).",
+      "recommendation": "Savininkas per 10 min peržiūri NAP trijuose šaltiniuose pagal matricą geo.md §5.",
+      "effort": "S",
+      "surface": "Off-Site Accounts",
+      "verify_check": "matricoje nebelieka 'nepatikrinta'"
+    }
+  ]
+}

@@ -1,0 +1,1268 @@
+{
+ "desktop:home": {
+  "vw": 1366,
+  "vh": 900,
+  "scrollW": 1366,
+  "total": 66,
+  "smallCount": 36,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Pereiti prie turinio",
+    "w": 139,
+    "h": 27,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "Žinynas",
+    "w": 51,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "Apie mane",
+    "w": 68,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "Kontaktai",
+    "w": 61,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\natsiliepimų Google\nGoogle a",
+    "w": 311,
+    "h": 25,
+    "y": 788
+   },
+   {
+    "t": "A",
+    "txt": "Visi renginiai",
+    "w": 132,
+    "h": 36,
+    "y": 901
+   },
+   {
+    "t": "A",
+    "txt": "Vestuvės",
+    "w": 110,
+    "h": 36,
+    "y": 901
+   },
+   {
+    "t": "A",
+    "txt": "Įmonių renginiai",
+    "w": 154,
+    "h": 36,
+    "y": 901
+   },
+   {
+    "t": "A",
+    "txt": "Pristatymai ir konferencijos",
+    "w": 230,
+    "h": 36,
+    "y": 901
+   },
+   {
+    "t": "A",
+    "txt": "Jubiliejai ir gimtadieniai",
+    "w": 204,
+    "h": 36,
+    "y": 901
+   },
+   {
+    "t": "A",
+    "txt": "Krikštynos ir komunijos",
+    "w": 202,
+    "h": 36,
+    "y": 945
+   },
+   {
+    "t": "A",
+    "txt": "Išleistuvės ir šimtadieniai",
+    "w": 217,
+    "h": 36,
+    "y": 945
+   },
+   {
+    "t": "A",
+    "txt": "Koncertai ir miesto šventės",
+    "w": 229,
+    "h": 36,
+    "y": 945
+   },
+   {
+    "t": "A",
+    "txt": "Balsas reklamai",
+    "w": 151,
+    "h": 36,
+    "y": 945
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1776
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1751
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1801
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 374,
+    "h": 31,
+    "y": 3388
+   },
+   {
+    "t": "A",
+    "txt": "Piotr Andrzejewski: lubię YouT",
+    "w": 427,
+    "h": 23,
+    "y": 4619
+   },
+   {
+    "t": "A",
+    "txt": "▶ CO SIĘ DZIEJE, odc. 52 (TVP ",
+    "w": 292,
+    "h": 23,
+    "y": 4686
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 1366,
+    "h": 864,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 1366,
+    "h": 864,
+    "op": "1"
+   }
+  ],
+  "fs": "17px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ },
+ "desktop:vestuviu": {
+  "vw": 1366,
+  "vh": 900,
+  "scrollW": 1366,
+  "total": 59,
+  "smallCount": 33,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Pereiti prie turinio",
+    "w": 139,
+    "h": 27,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "Žinynas",
+    "w": 51,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "Apie mane",
+    "w": 68,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "Kontaktai",
+    "w": 61,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\natsiliepimų Google\nGoogle a",
+    "w": 292,
+    "h": 24,
+    "y": 609
+   },
+   {
+    "t": "A",
+    "txt": "Visi renginiai",
+    "w": 132,
+    "h": 36,
+    "y": 721
+   },
+   {
+    "t": "A",
+    "txt": "Vestuvės",
+    "w": 110,
+    "h": 36,
+    "y": 721
+   },
+   {
+    "t": "A",
+    "txt": "Įmonių renginiai",
+    "w": 154,
+    "h": 36,
+    "y": 721
+   },
+   {
+    "t": "A",
+    "txt": "Pristatymai ir konferencijos",
+    "w": 230,
+    "h": 36,
+    "y": 721
+   },
+   {
+    "t": "A",
+    "txt": "Jubiliejai ir gimtadieniai",
+    "w": 204,
+    "h": 36,
+    "y": 721
+   },
+   {
+    "t": "A",
+    "txt": "Krikštynos ir komunijos",
+    "w": 202,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Išleistuvės ir šimtadieniai",
+    "w": 217,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Koncertai ir miesto šventės",
+    "w": 229,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Balsas reklamai",
+    "w": 151,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1852
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1827
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1877
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 307,
+    "h": 38,
+    "y": 4463
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 130,
+    "h": 23,
+    "y": 5677
+   },
+   {
+    "t": "A",
+    "txt": "bravvoband@gmail.com",
+    "w": 202,
+    "h": 23,
+    "y": 5677
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 1366,
+    "h": 684,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 1366,
+    "h": 684,
+    "op": "1"
+   }
+  ],
+  "fs": "17px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ },
+ "desktop:pl": {
+  "vw": 1366,
+  "vh": 900,
+  "scrollW": 1366,
+  "total": 66,
+  "smallCount": 36,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Przejdź do treści",
+    "w": 130,
+    "h": 27,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "Poradnik",
+    "w": 56,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "O mnie",
+    "w": 45,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "Kontakt",
+    "w": 50,
+    "h": 22,
+    "y": 23
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\nopinii w Google\nOpinie Goog",
+    "w": 257,
+    "h": 25,
+    "y": 677
+   },
+   {
+    "t": "A",
+    "txt": "Wszystkie imprezy",
+    "w": 172,
+    "h": 36,
+    "y": 791
+   },
+   {
+    "t": "A",
+    "txt": "Wesele",
+    "w": 97,
+    "h": 36,
+    "y": 791
+   },
+   {
+    "t": "A",
+    "txt": "Imprezy firmowe",
+    "w": 158,
+    "h": 36,
+    "y": 791
+   },
+   {
+    "t": "A",
+    "txt": "Prezentacje i konferencje",
+    "w": 217,
+    "h": 36,
+    "y": 791
+   },
+   {
+    "t": "A",
+    "txt": "Jubileusze i urodziny",
+    "w": 186,
+    "h": 36,
+    "y": 791
+   },
+   {
+    "t": "A",
+    "txt": "Chrzciny i komunie",
+    "w": 173,
+    "h": 36,
+    "y": 835
+   },
+   {
+    "t": "A",
+    "txt": "Studniówki i bale",
+    "w": 161,
+    "h": 36,
+    "y": 835
+   },
+   {
+    "t": "A",
+    "txt": "Koncerty i festyny",
+    "w": 168,
+    "h": 36,
+    "y": 835
+   },
+   {
+    "t": "A",
+    "txt": "Głos do reklam",
+    "w": 147,
+    "h": 36,
+    "y": 835
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1666
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1640
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1691
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 374,
+    "h": 31,
+    "y": 3380
+   },
+   {
+    "t": "A",
+    "txt": "Piotr Andrzejewski: lubię YouT",
+    "w": 427,
+    "h": 23,
+    "y": 4634
+   },
+   {
+    "t": "A",
+    "txt": "▶ CO SIĘ DZIEJE, odc. 52 (TVP ",
+    "w": 292,
+    "h": 23,
+    "y": 4702
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 1366,
+    "h": 754,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 1366,
+    "h": 754,
+    "op": "1"
+   }
+  ],
+  "fs": "17px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ },
+ "mobile:home": {
+  "vw": 390,
+  "vh": 664,
+  "scrollW": 390,
+  "total": 63,
+  "smallCount": 31,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Pereiti prie turinio",
+    "w": 131,
+    "h": 26,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\natsiliepimų Google\nGoogle a",
+    "w": 311,
+    "h": 25,
+    "y": 651
+   },
+   {
+    "t": "A",
+    "txt": "Visi renginiai",
+    "w": 132,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Vestuvės",
+    "w": 110,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Įmonių renginiai",
+    "w": 154,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Pristatymai ir konferencijos",
+    "w": 230,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Jubiliejai ir gimtadieniai",
+    "w": 204,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Krikštynos ir komunijos",
+    "w": 202,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Išleistuvės ir šimtadieniai",
+    "w": 217,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Koncertai ir miesto šventės",
+    "w": 229,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Balsas reklamai",
+    "w": 151,
+    "h": 36,
+    "y": 749
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 1979
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2153
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2351
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 288,
+    "h": 24,
+    "y": 5177
+   },
+   {
+    "t": "A",
+    "txt": "▶ CO SIĘ DZIEJE, odc. 52 (TVP ",
+    "w": 274,
+    "h": 22,
+    "y": 7325
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 130,
+    "h": 23,
+    "y": 7770
+   },
+   {
+    "t": "A",
+    "txt": "bravvoband@gmail.com",
+    "w": 202,
+    "h": 23,
+    "y": 7801
+   },
+   {
+    "t": "A",
+    "txt": "WhatsApp",
+    "w": 88,
+    "h": 23,
+    "y": 7801
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 99,
+    "h": 19,
+    "y": 9206
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 390,
+    "h": 712,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 390,
+    "h": 712,
+    "op": "1"
+   }
+  ],
+  "fs": "16px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ },
+ "mobile:vestuviu": {
+  "vw": 390,
+  "vh": 664,
+  "scrollW": 390,
+  "total": 56,
+  "smallCount": 30,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Pereiti prie turinio",
+    "w": 131,
+    "h": 26,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\natsiliepimų Google\nGoogle a",
+    "w": 292,
+    "h": 24,
+    "y": 570
+   },
+   {
+    "t": "A",
+    "txt": "Visi renginiai",
+    "w": 132,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Vestuvės",
+    "w": 110,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Įmonių renginiai",
+    "w": 154,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Pristatymai ir konferencijos",
+    "w": 230,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Jubiliejai ir gimtadieniai",
+    "w": 204,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Krikštynos ir komunijos",
+    "w": 202,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Išleistuvės ir šimtadieniai",
+    "w": 217,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Koncertai ir miesto šventės",
+    "w": 229,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Balsas reklamai",
+    "w": 151,
+    "h": 36,
+    "y": 667
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2094
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2268
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2466
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 230,
+    "h": 28,
+    "y": 5319
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 130,
+    "h": 23,
+    "y": 7230
+   },
+   {
+    "t": "A",
+    "txt": "bravvoband@gmail.com",
+    "w": 202,
+    "h": 23,
+    "y": 7261
+   },
+   {
+    "t": "A",
+    "txt": "WhatsApp",
+    "w": 88,
+    "h": 23,
+    "y": 7261
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 99,
+    "h": 19,
+    "y": 8672
+   },
+   {
+    "t": "A",
+    "txt": "bravvoband@gmail.com",
+    "w": 154,
+    "h": 19,
+    "y": 8672
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 390,
+    "h": 630,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 390,
+    "h": 630,
+    "op": "1"
+   }
+  ],
+  "fs": "16px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ },
+ "mobile:pl": {
+  "vw": 390,
+  "vh": 664,
+  "scrollW": 390,
+  "total": 63,
+  "smallCount": 31,
+  "small": [
+   {
+    "t": "A",
+    "txt": "Przejdź do treści",
+    "w": 122,
+    "h": 26,
+    "y": 0
+   },
+   {
+    "t": "A",
+    "txt": "Peter Bravvo",
+    "w": 139,
+    "h": 18,
+    "y": 25
+   },
+   {
+    "t": "A",
+    "txt": "LT",
+    "w": 32,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "PL",
+    "w": 33,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "RU",
+    "w": 36,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "EN",
+    "w": 35,
+    "h": 24,
+    "y": 22
+   },
+   {
+    "t": "A",
+    "txt": "39\nopinii w Google\nOpinie Goog",
+    "w": 257,
+    "h": 25,
+    "y": 668
+   },
+   {
+    "t": "A",
+    "txt": "Wszystkie imprezy",
+    "w": 172,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Wesele",
+    "w": 97,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Imprezy firmowe",
+    "w": 158,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Prezentacje i konferencje",
+    "w": 217,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Jubileusze i urodziny",
+    "w": 186,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Chrzciny i komunie",
+    "w": 173,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Studniówki i bale",
+    "w": 161,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Koncerty i festyny",
+    "w": 168,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Głos do reklam",
+    "w": 147,
+    "h": 36,
+    "y": 765
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2045
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2219
+   },
+   {
+    "t": "A",
+    "txt": "Google",
+    "w": 42,
+    "h": 18,
+    "y": 2417
+   },
+   {
+    "t": "A",
+    "txt": "YouTube: Bravvo BAND →",
+    "w": 288,
+    "h": 24,
+    "y": 5254
+   },
+   {
+    "t": "A",
+    "txt": "▶ CO SIĘ DZIEJE, odc. 52 (TVP ",
+    "w": 274,
+    "h": 22,
+    "y": 7403
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 130,
+    "h": 23,
+    "y": 7876
+   },
+   {
+    "t": "A",
+    "txt": "bravvoband@gmail.com",
+    "w": 202,
+    "h": 23,
+    "y": 7907
+   },
+   {
+    "t": "A",
+    "txt": "WhatsApp",
+    "w": 88,
+    "h": 23,
+    "y": 7907
+   },
+   {
+    "t": "A",
+    "txt": "+370 607 03318",
+    "w": 99,
+    "h": 19,
+    "y": 9321
+   }
+  ],
+  "fixed": [],
+  "cv": [
+   {
+    "cls": "scene",
+    "id": "",
+    "pos": "absolute",
+    "z": "-2",
+    "pe": "auto",
+    "w": 390,
+    "h": 728,
+    "op": "1"
+   },
+   {
+    "cls": "globe",
+    "id": "",
+    "pos": "absolute",
+    "z": "0",
+    "pe": "none",
+    "w": 390,
+    "h": 728,
+    "op": "1"
+   }
+  ],
+  "fs": "16px",
+  "small12": 0,
+  "vp": "width=device-width,initial-scale=1",
+  "failed": []
+ }
+}

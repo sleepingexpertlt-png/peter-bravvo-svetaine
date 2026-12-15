@@ -1,0 +1,67 @@
+{
+  "category": "GEO / AI paieškos matomumas",
+  "score": 58,
+  "what_works": [
+    "robots.txt sąmoningai leidžia GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Bingbot",
+    "llms.txt + llms-full.txt, Lighthouse pass",
+    "Turinys pasiekiamas be JS (~704 žodžiai)",
+    "FAQPage, Person, ProfessionalService, VideoObject JSON-LD; hreflang 4 kalbos",
+    "Vaikų TV kanalas svetainėje ir llms.txt nepavadintas (tik „tarptautinis vaikų TV kanalas“)"
+  ],
+  "findings": [
+    {
+      "title": "peterbravvo.lt nerandama nė vienoje iš 6 paieškų (net pagal vardą)",
+      "severity": "high",
+      "description": "WebSearch 2026-12-15: 0/6 (LT, PL, RU, EN, vardas, kaina). Tas pats kaip 12-02. Dominuoja paslaugos.lt.",
+      "recommendation": "GSC (domeno) patvirtinimas + sitemap pateikimas, Bing Webmaster + IndexNow, 3–5 išorinės nuorodos (paslaugos.lt, UwB, GBP svetainės laukas). Pakartoti 2027-01-14.",
+      "effort": "M",
+      "surface": "Off-Site Accounts",
+      "verify_check": "site:peterbravvo.lt Google'e ir GSC 'URL inspection' = indexed; paieška 'Peter Bravvo' rodo domeną"
+    },
+    {
+      "title": "Nėra vieno sujungiančio entiteto šaltinio (Wikidata/LinkedIn/paslaugos.lt)",
+      "severity": "medium",
+      "description": "JSON-LD sameAs turi tik IG/FB/YT/GBP. Vardų variantai (Bravvo/Bravo/Andrzejewski/Andžejevskis) išsklaidyti; UwB puslapyje 'Peter Bravo'.",
+      "recommendation": "Pridėti paslaugos.lt profilį ir (kai bus 2+ nepriklausomi šaltiniai) Wikidata; po to papildyti sameAs. UwB prašyti pataisyti į 'Bravvo' ir pridėti nuorodą.",
+      "effort": "M",
+      "surface": "Off-Site Accounts",
+      "verify_check": "JSON-LD sameAs turi ≥1 nepriklausomą katalogą/enciklopediją; UwB puslapis turi 'Bravvo' ir href į peterbravvo.lt"
+    },
+    {
+      "title": "GBP ir vestuvesplius.lt nuorodos vedė ne į svetainę (2026-11-26 duomuo)",
+      "severity": "high",
+      "description": "AUDITAS.md: GBP svetainė = Instagram, skelbimas 111829 → senas mozello. Dabartinė būsena nepatikrinta šioje sesijoje.",
+      "recommendation": "Patikrinti ir pakeisti į https://peterbravvo.lt (savininkas, ~2 min).",
+      "effort": "S",
+      "surface": "Off-Site Accounts",
+      "verify_check": "GBP profilyje 'Svetainė' = https://peterbravvo.lt; skelbimo nuoroda atsidaro į peterbravvo.lt"
+    },
+    {
+      "title": "llms.txt: 19 spaudos nuorodų be ':' pastabų",
+      "severity": "low",
+      "description": "agentic_check format_note_counts notes-without-colon: 19 (eil. ~132–150). Lighthouse pass, bet pastabos neskaitomos.",
+      "recommendation": "Generatoriuje (src/build2.py) formatuoti `- [t](url): aprašas`.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "agentic_check.py --json → llms.format_note_counts tuščias"
+    },
+    {
+      "title": "Kainų ir faktų teiginiai be nepriklausomo patvirtinimo puslapyje",
+      "severity": "medium",
+      "description": "'400+ renginių, 150+ vestuvių' tik savaime; spaudos nuorodos yra llms.txt, bet ne prie teiginių vestuvių puslapyje.",
+      "recommendation": "Prie vestuvių puslapio pridėti 'Spaudoje' eilutę su 2–3 faktai.json press nuorodomis (TVP Wilno, Kurier Wileński).",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "vestuviu-vedejas/index.html turi <a> į wilno.tvp.pl ir kurierwilenski.lt"
+    },
+    {
+      "title": "Citavimui tinkamas kainų/DUK turinys jau yra – bet AI jo nemato dėl indeksavimo",
+      "severity": "info",
+      "description": "FAQPage ir /zinynas/kiek-kainuoja-vestuviu-vedejas/ turi tiesioginį atsakymą; bot'as 1003 klausimai → 0 paminėjimų (AI_MATOMUMAS).",
+      "recommendation": "Nieko nekeisti turinyje (Google Dec 2026 core update rollout – tik klaidų taisymai); spręsti indeksavimą/nuorodas.",
+      "effort": "S",
+      "surface": "Codebase/CMS",
+      "verify_check": "Po indeksavimo: pakartoti 6 užklausas, žr. recheck +30 d."
+    }
+  ]
+}
