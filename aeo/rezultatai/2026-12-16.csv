@@ -89,3 +89,93 @@ data,tiekejas,id,kalba,klasteris,tier,tikslas,promptas,paminetas,cituotas,vieta,
 2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K090-en,en,tradicijos,3,z-tradicijos,Polish wedding traditions,0,0,,,
 2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K091-lt,lt,tradicijos,3,z-tradicijos,Piršlio vaidmuo lietuviškose vestuvėse,0,0,,,
 2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K091-pl,pl,tradicijos,3,z-tradicijos,Rola swata na litewskim weselu,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K091-ru,ru,tradicijos,3,z-tradicijos,Роль свата на литовской свадьбе,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K091-en,en,tradicijos,3,z-tradicijos,Role of the matchmaker in Lithuanian weddings,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K092-lt,lt,tradicijos,3,z-tradicijos,Kas yra marčios atvežimas?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K092-pl,pl,tradicijos,3,z-tradicijos,Co to jest przywiezienie synowej?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K092-ru,ru,tradicijos,3,z-tradicijos,Что такое привоз невесты?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K092-en,en,tradicijos,3,z-tradicijos,What is the Lithuanian bride-bringing custom?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K093-lt,lt,tradicijos,3,z-tradicijos,Ar dar daromi vestuvių vartai?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K093-pl,pl,tradicijos,3,z-tradicijos,Czy jeszcze robi się bramy weselne?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K093-ru,ru,tradicijos,3,z-tradicijos,Делают ли ещё свадебные ворота?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K093-en,en,tradicijos,3,z-tradicijos,Are wedding gates still a thing?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K094-lt,lt,tradicijos,3,z-tradicijos,Jaunosios vogimas: ar verta?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K094-pl,pl,tradicijos,3,z-tradicijos,Porwanie panny młodej: czy warto?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K094-ru,ru,tradicijos,3,z-tradicijos,Кража невесты: стоит ли?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K094-en,en,tradicijos,3,z-tradicijos,Bride kidnapping game: is it a good idea?,0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K095-lt,lt,tradicijos,3,z-tradicijos,"Vestuvių tradicijos, kurių geriau atsisakyti",0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K095-pl,pl,tradicijos,3,z-tradicijos,"Tradycje weselne, z których lepiej zrezygnować",0,0,,,
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K095-ru,ru,tradicijos,3,z-tradicijos,"Свадебные традиции, от которых лучше отказаться",,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K095-en,en,tradicijos,3,z-tradicijos,Wedding traditions better skipped,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K096-lt,lt,tradicijos,3,z-tradicijos,Šiuolaikinės vestuvių tradicijos,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K096-pl,pl,tradicijos,3,z-tradicijos,Nowoczesne tradycje weselne,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K096-ru,ru,tradicijos,3,z-tradicijos,Современные свадебные традиции,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K096-en,en,tradicijos,3,z-tradicijos,Modern wedding traditions,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K097-lt,lt,tradicijos,3,z-tradicijos,Vestuvių puokštės mėtymas: tradicijos kilmė,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K097-pl,pl,tradicijos,3,z-tradicijos,Rzucanie bukietem: skąd tradycja,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K097-ru,ru,tradicijos,3,z-tradicijos,Бросание букета: откуда традиция,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K097-en,en,tradicijos,3,z-tradicijos,Bouquet toss: where it comes from,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K098-lt,lt,tradicijos,3,z-tradicijos,Ką reiškia vestuvinis tortas?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K098-pl,pl,tradicijos,3,z-tradicijos,Co symbolizuje tort weselny?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K098-ru,ru,tradicijos,3,z-tradicijos,Что символизирует свадебный торт?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K098-en,en,tradicijos,3,z-tradicijos,What does the wedding cake symbolise?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K099-lt,lt,tradicijos,3,z-tradicijos,Kodėl jaunasis neša jaunąją per slenkstį?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K099-pl,pl,tradicijos,3,z-tradicijos,Dlaczego pan młody przenosi pannę młodą przez próg?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K099-ru,ru,tradicijos,3,z-tradicijos,Почему жених переносит невесту через порог?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K099-en,en,tradicijos,3,z-tradicijos,Why does the groom carry the bride over the threshold?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K100-lt,lt,tradicijos,3,z-tradicijos,Vestuvių dovanų tradicijos Lietuvoje,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K100-pl,pl,tradicijos,3,z-tradicijos,Tradycje prezentów weselnych na Litwie,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K100-ru,ru,tradicijos,3,z-tradicijos,Традиции свадебных подарков в Литве,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K100-en,en,tradicijos,3,z-tradicijos,Wedding gift customs in Lithuania,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K101-lt,lt,tradicijos,3,z-tradicijos,Kiek pinigų dovanoti vestuvėms Lietuvoje?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K101-pl,pl,tradicijos,3,z-tradicijos,Ile pieniędzy dać na wesele na Litwie?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K101-ru,ru,tradicijos,3,z-tradicijos,Сколько дарить на свадьбу в Литве?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K101-en,en,tradicijos,3,z-tradicijos,How much money to give at a Lithuanian wedding?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K102-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai be banalumo,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K102-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy weselne bez obciachu,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K102-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Свадебные конкурсы без пошлости,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K102-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding games that aren't cheesy,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K103-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Šiuolaikiniai vestuvių žaidimai 2026,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K103-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Nowoczesne zabawy weselne 2026,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K103-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Современные свадебные конкурсы 2026,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K103-en,en,zaidimai,3,z-vestuviu-zaidimai,Modern wedding games 2026,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K104-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai svečiams prie stalo,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K104-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy weselne przy stole,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K104-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Застольные конкурсы на свадьбе,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K104-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding table games for guests,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K105-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Batų žaidimas vestuvėse: klausimai,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K105-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Gra w buty na weselu: pytania,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K105-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Игра в туфли на свадьбе: вопросы,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K105-en,en,zaidimai,3,z-vestuviu-zaidimai,Shoe game wedding questions,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K106-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių viktorina apie jaunuosius,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K106-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Quiz o parze młodej,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K106-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Викторина о молодых,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K106-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding quiz about the couple,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K107-lt,lt,zaidimai,3,z-vestuviu-zaidimai,"Žaidimai, kurie sujungia jaunojo ir jaunosios gimines",,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K107-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy łączące rodziny pary młodej,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K107-ru,ru,zaidimai,3,z-vestuviu-zaidimai,"Игры, объединяющие семьи жениха и невесты",,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K107-en,en,zaidimai,3,z-vestuviu-zaidimai,Games that bring both families together,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K108-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai keliomis kalbomis,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K108-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy weselne w kilku językach,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K108-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Конкурсы на свадьбе на нескольких языках,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K108-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding games in several languages,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K109-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Šokių žaidimai vestuvėse,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K109-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy taneczne na weselu,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K109-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Танцевальные конкурсы на свадьбе,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K109-en,en,zaidimai,3,z-vestuviu-zaidimai,Dance games at weddings,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K110-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai vyresniems svečiams,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K110-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy weselne dla starszych gości,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K110-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Конкурсы для пожилых гостей на свадьбе,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K110-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding games for older guests,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K111-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai vaikams,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K111-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy dla dzieci na weselu,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K111-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Конкурсы для детей на свадьбе,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K111-en,en,zaidimai,3,z-vestuviu-zaidimai,Wedding games for kids,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K112-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Kokių vestuvių žaidimų nedaryti?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K112-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Jakich zabaw weselnych unikać?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K112-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Каких конкурсов на свадьбе избегать?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K112-en,en,zaidimai,3,z-vestuviu-zaidimai,Which wedding games to avoid?,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K113-lt,lt,zaidimai,3,z-vestuviu-zaidimai,Vestuvių žaidimai su muzika,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K113-pl,pl,zaidimai,3,z-vestuviu-zaidimai,Zabawy weselne z muzyką,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K113-ru,ru,zaidimai,3,z-vestuviu-zaidimai,Музыкальные конкурсы на свадьбе,,,,,HTTP 429
+2026-12-16,openrouter:nvidia/nemotron-3.5-super-vl:free,K113-en,en,zaidimai,3,z-vestuviu-zaidimai,Music games for weddings,,,,,HTTP 429
