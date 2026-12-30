@@ -1,27 +1,27 @@
 # Peter Bravvo – AEO matavimas
-Atnaujinta: 2026-12-29. Patikrų: 2990.
+Atnaujinta: 2026-12-30. Patikrų: 3080.
 
 Paminėtas = atsakymo tekste yra Peter Bravvo / Andrzejewski. Cituotas = tarp šaltinių yra peterbravvo.lt.
 
 ## Pagal tiekėją
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| openrouter:nvidia/nemotron-3.5-super-vl:free | 2990 | 67 (2 %) | 0 (0 %) |
+| openrouter:nvidia/nemotron-3.5-super-vl:free | 3080 | 67 (2 %) | 0 (0 %) |
 
 ## Pagal kalbą
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
-| en | 749 | 18 (2 %) | 0 (0 %) |
-| lt | 744 | 18 (2 %) | 0 (0 %) |
-| pl | 749 | 13 (1 %) | 0 (0 %) |
-| ru | 748 | 18 (2 %) | 0 (0 %) |
+| en | 772 | 18 (2 %) | 0 (0 %) |
+| lt | 766 | 18 (2 %) | 0 (0 %) |
+| pl | 771 | 13 (1 %) | 0 (0 %) |
+| ru | 771 | 18 (2 %) | 0 (0 %) |
 
 ## Pagal lygį
 | | patikrų | paminėtas | cituotas |
 |---|---|---|---|
 | 1 | 1472 | 67 (4 %) | 0 (0 %) |
 | 2 | 799 | 0 (0 %) | 0 (0 %) |
-| 3 | 719 | 0 (0 %) | 0 (0 %) |
+| 3 | 809 | 0 (0 %) | 0 (0 %) |
 
 ## Pagal temą
 | | patikrų | paminėtas | cituotas |
@@ -42,9 +42,9 @@ Paminėtas = atsakymo tekste yra Peter Bravvo / Andrzejewski. Cituotas = tarp š
 | kalbos | 143 | 0 (0 %) | 0 (0 %) |
 | pasirinkti | 216 | 0 (0 %) | 0 (0 %) |
 | scenarijus | 64 | 0 (0 %) | 0 (0 %) |
-| sveikinimai | 88 | 0 (0 %) | 0 (0 %) |
+| sveikinimai | 128 | 0 (0 %) | 0 (0 %) |
 | tradicijos | 165 | 0 (0 %) | 0 (0 %) |
-| zaidimai | 330 | 0 (0 %) | 0 (0 %) |
+| zaidimai | 380 | 0 (0 %) | 0 (0 %) |
 
 ## Dažniausiai cituojami šaltiniai (konkurentai ir katalogai)
 | domenas | kartų |
